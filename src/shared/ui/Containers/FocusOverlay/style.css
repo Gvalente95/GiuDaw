@@ -1,0 +1,21 @@
+.ui-focus-overlay--with-panel {
+  position: absolute;
+  background: color;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.ui-focus-overlay--without-panel {
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background: color;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}

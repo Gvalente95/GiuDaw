@@ -1,0 +1,102 @@
+.segmented-options {
+  display: grid;
+  width: 95%;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 0;
+  border: 1px solid #324564;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-right: 10px;
+}
+
+.segmented-options-button {
+  height: 22px;
+  padding: 0 6px;
+  border: 0;
+  border-right: 1px solid #324564;
+  border-radius: 0;
+  background: linear-gradient(180deg, #17243a 0%, #101a2b 100%);
+  color: #9fb6de;
+  font-size: 10px;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    border-color 120ms ease,
+    box-shadow 120ms ease,
+    background-color 120ms ease,
+    color 120ms ease;
+}
+
+.segmented-options-button:last-child {
+  border-right: 0;
+}
+
+.segmented-options-button:hover {
+  border-color: #3f5a83;
+}
+
+.segmented-options-button:focus-visible {
+  outline: none;
+  border-color: color-mix(in srgb, var(--node-accent), #8ca8d7 35%);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--node-accent), transparent 74%);
+}
+
+.segmented-options-button.is-active {
+  background: linear-gradient(180deg, #1f304b 0%, #15273f 100%);
+  color: #ffffff;
+}
+
+.segmented-options--arp-rate {
+  border-color: #4f5f76;
+  background: linear-gradient(180deg, #f2f6ff 0%, #dce7ff 100%);
+}
+
+.segmented-options--arp-rate .segmented-options-button {
+  background: linear-gradient(180deg, #f9fbff 0%, #e9f0ff 100%);
+  color: #11213b;
+  border-right-color: #8ea3c6;
+  opacity: 0.6;
+}
+
+.segmented-options--arp-rate .segmented-options-button:hover {
+  opacity: 0.8;
+  background: linear-gradient(180deg, #e2e4e8 0%, #bbc1cd 100%);
+}
+
+.segmented-options--arp-rate .segmented-options-button.is-active {
+  background: linear-gradient(180deg, #18263b 0%, #070d14 100%);
+  color: #ffffff;
+}
+
+.segmented-options--arp-rate .segmented-options-button.is-active .arp-rate-icon {
+  filter: brightness(0) invert(1);
+}
+
+.segmented-options-button--icon {
+  padding: 0;
+}
+
+.segmented-options-icon {
+  filter: brightness(0) invert(1);
+  width: 13px;
+  height: 13px;
+}
+
+.segmented-options-icon rect {
+  fill: currentColor;
+}
+
+.segmented-options-icon path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.segmented-options.is-context-target {
+  box-shadow:
+    0 0 0 1.5px color-mix(in srgb, var(--accent), #ffffff 30%),
+    0 0 6px color-mix(in srgb, var(--accent), transparent 60%);
+}

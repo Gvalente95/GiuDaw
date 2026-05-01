@@ -1,0 +1,88 @@
+.region-editor {
+  width: 100%;
+  height: 100%;
+  background-color: var(--quintinary-color);
+}
+
+.region-editor--empty {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.region-editor--container {
+  box-sizing: border-box;
+  height: 100%;
+  pointer-events: all;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior: none;
+  white-space: nowrap;
+  cursor: crosshair;
+}
+
+.region-editor--region-image--container {
+  position: relative;
+  height: calc(100% - 20px);
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior: none;
+}
+
+.region-editor--region-image {
+  background-color: rgb(27, 55, 91);
+  pointer-events: none;
+  z-index: 1;
+  display: block;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  object-fit: fill;
+}
+
+.region-editor--region-image-crop {
+  position: absolute;
+  background-color: rgb(0, 0, 0);
+  height: 100%;
+  opacity: 0.4;
+}
+
+.region-editor--sel-zone,
+.region-editor--sel-zone--dragged {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.1);
+  height: 100%;
+  cursor: ns-resize;
+}
+
+.region-editor--sel-zone--dragged {
+  background-color: rgba(0, 208, 255, 0.1);
+  filter: brightness(0.9);
+}
+
+.region-editor--editor-menu {
+  height: 20px;
+  display: flex;
+  flex-direction: row;
+  top: 0;
+}
+
+.region-editor--editor-menu > * {
+  flex: 1;
+}
+
+.region-editor--editor-menu--field {
+  border: 1px solid black;
+}
+
+.region-editor--playhead {
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background-color: white;
+}

@@ -1,0 +1,127 @@
+.track-editor {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  height: 100%;
+  overscroll-behavior-y: none;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+
+.track-editor--track-info {
+  width: 100%;
+  height: 30px;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  color: white;
+}
+
+.track-editor--track-info-lock-button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: none;
+  background: transparent;
+  border: none;
+  pointer-events: all;
+  width: 30;
+  height: 20;
+  margin-right: 15px;
+}
+
+.track-editor--track-info {
+  display: flex;
+  align-items: center;
+}
+
+.track-editor--track-info-name {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.track-editor--row {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.track-editor--connector-vertical {
+  position: absolute;
+  width: 1px;
+  background: rgb(255, 255, 255);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.track-editor--connector {
+  position: absolute;
+  top: 50%;
+  height: 1px;
+  background: white;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.track-editor--col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.track-editor--controllers-container {
+  width: calc(100% - 20px);
+  height: 100%;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  position: relative;
+  pointer-events: all;
+  background-size: 32px 32px;
+  background-position: 0 0;
+}
+
+.track-editor--ghost-controller {
+  margin-top: 20px;
+  width: 200px;
+  height: 80px;
+  border-radius: 5px;
+  background-color: grey;
+  opacity: 0.4;
+  z-index: 0;
+  position: relative;
+  pointer-events: auto;
+  cursor: pointer;
+}
+.track-editor--ghost-controller:hover {
+  filter: brightness(1.5);
+}
+
+.track-editor--background {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: calc(100% - 20px);
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  background-color: rgba(var(--track-color), 0.3);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(60, 60, 80, 0.12) 0%, rgba(30, 30, 40, 0.18) 100%);
+  background-size:
+    32px 32px,
+    32px 32px,
+    100% 100%;
+}

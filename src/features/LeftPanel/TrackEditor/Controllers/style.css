@@ -1,0 +1,127 @@
+.controller-outter,
+.controller-outter--disabled,
+.controller-outter--dragged,
+.controller-outter--copy {
+  max-width: 240px;
+  min-width: 160px;
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+  height: auto;
+  width: fit-content;
+  background-color: rgb(76, 83, 130);
+  border: 1px solid black;
+  box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.4);
+  pointer-events: auto;
+  left: 0px;
+  top: 0px;
+}
+
+.controller-outter--disabled {
+  opacity: 0.5;
+}
+
+.controller-outter:hover,
+.controller-outter--disabled:hover {
+  filter: brightness(1.2);
+}
+
+.controller-outter--dragged {
+  outline: 1px solid white;
+  height: auto;
+  z-index: 9999 !important;
+  width: fit-content;
+  position: fixed;
+  pointer-events: none;
+}
+
+.controller-outter--copy {
+  outline: 1px solid white;
+  z-index: -1;
+  opacity: 1;
+  pointer-events: none;
+}
+
+.controller-header,
+.controller-header--fx,
+.controller-header--instrument,
+.controller-header--midi-transformer {
+  color: black;
+  text-align: center;
+  height: 20px;
+  width: 100%;
+  background-color: var(--quintinary-color);
+  cursor: pointer;
+}
+
+.controller-header--fx {
+  background-color: rgb(57, 214, 86);
+}
+
+.controller-header--instrument {
+  background-color: rgb(156, 34, 238);
+}
+.controller-header--midi-transformer {
+  background-color: rgb(252, 151, 19);
+}
+
+.controller-container {
+  height: 100%;
+  width: 100%;
+  align-content: center;
+  margin: 5px;
+}
+
+.close-button,
+.enable-button--off,
+.enable-button--on {
+  display: flex;
+  position: absolute;
+  z-index: 999;
+  background-color: rgba(76, 76, 76, 0.381);
+  color: rgb(0, 0, 0);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  font-size: 8px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.enable-button--off,
+.enable-button--on {
+  background-color: rgba(255, 166, 0, 0.497);
+  position: absolute;
+  right: 0px;
+}
+.enable-button--on {
+  background-color: rgb(255, 166, 0);
+}
+
+.controller-header--close-button:hover {
+  filter: brightness(1.2);
+}
+
+.controller-container label {
+  display: flex;
+  justify-content: flex-start;
+  text-align: left;
+  align-items: center;
+  font-size: 8px;
+  margin-right: 12px; /* Consistent space to the right of label */
+  margin-bottom: 8px; /* Optional: vertical spacing between label rows */
+  gap: 10px;
+}
+
+.controller-debug-module-output {
+  background: #222;
+  color: #b5e853;
+  font-family: "Fira Mono", "Consolas", "Menlo", monospace;
+  font-size: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  margin-top: 10px;
+  white-space: pre;
+  overflow-x: auto;
+}

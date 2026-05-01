@@ -1,0 +1,28 @@
+.node-meter-fallback-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.node-meter-fallback-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #334468;
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 10px;
+  color: #9cb0d8;
+  background: #111b2f;
+}
+
+.node-meter-fallback-pill.is-on {
+  border-color: #4a8f68;
+  color: #d8f5e7;
+}
+
+.node-meter-fallback-pill.is-on .player-signal-dot {
+  border-color: #76d8a4;
+  background: #2fcb76;
+  box-shadow: 0 0 7px rgb(47 203 118 / 64%);
+}

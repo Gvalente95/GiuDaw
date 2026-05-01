@@ -1,0 +1,23 @@
+.ui-scrollable-button {
+  min-width: 48px;
+  min-height: 32px;
+  background-color: var(--button-bg, #3a3a3a);
+  border: 1px solid var(--button-border-color, #555);
+  color: var(--text-color, white);
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.ui-scrollable-button:active {
+  background-color: var(--button-active-bg, #2a2a2a);
+}
+.ui-scrollable-button:focus {
+  outline: none;
+  border-color: var(--focus-ring-color, #777);
+  background-color: var(--button-hover-bg, #4a4a4a);
+}

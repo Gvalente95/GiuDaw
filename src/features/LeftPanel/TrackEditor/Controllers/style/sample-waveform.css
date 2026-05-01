@@ -1,0 +1,116 @@
+.sample-waveform {
+  width: 100%;
+  height: 56px;
+  border: 1px solid #2f3d5a;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #101a2b 0%, #0c1423 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+.sample-waveform--interactive {
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.sample-waveform--dragging {
+  cursor: ew-resize;
+}
+
+.sample-waveform svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.sample-waveform-duration {
+  position: absolute;
+  bottom: 3px;
+  right: 5px;
+  font-size: 9px;
+  color: #8fa3c8;
+  opacity: 0.7;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.sample-waveform-fill {
+  fill: color-mix(in srgb, var(--node-accent), transparent 82%);
+}
+
+.sample-waveform-line {
+  fill: none;
+  stroke: color-mix(in srgb, var(--node-accent), #d8e6ff 28%);
+  stroke-width: 0.7;
+  stroke-linecap: round;
+  shape-rendering: crispEdges;
+}
+
+.sample-waveform-dim {
+  fill: rgba(0, 0, 0, 0.55);
+}
+
+.sample-waveform-marker {
+  stroke-width: 0.6;
+  stroke-dasharray: 2 1.5;
+}
+
+.sample-waveform-marker--start {
+  stroke: #5bef8d;
+}
+
+.sample-waveform-marker--end {
+  stroke: #ef5b5b;
+}
+
+.sample-waveform-playhead {
+  stroke: #ffe066;
+  stroke-width: 0.7;
+  cursor: ew-resize;
+}
+
+.sample-waveform--empty {
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  color: #8fa3c8;
+}
+
+.sample-waveform--play-button {
+  position: absolute;
+  top: 0px;
+  right: -2px;
+  width: 40px;
+  height: 18px;
+  background: rgba(24, 88, 205, 0.17);
+  border-bottom-left-radius: 10px;
+  font-size: 4px;
+  line-height: 1;
+  display: grid;
+  color: rgba(255, 255, 255, 0.695);
+  place-items: center;
+  border: transparent;
+}
+
+.sample-waveform--play-button:hover {
+  background: rgba(62, 109, 198, 0.5);
+  cursor: pointer;
+  color: white;
+}
+
+.sample-waveform--play-button.is-playing:hover {
+  background: rgba(77, 189, 114, 0.5);
+  cursor: pointer;
+  color: white;
+}
+
+.sample-waveform--play-button.is-playing {
+  background: rgba(77, 189, 114, 0.3);
+  color: white;
+}
+
+.sample-waveform.is-param-automated {
+  box-shadow:
+    0 0 0 1.5px rgb(255 82 82 / 55%),
+    0 0 6px rgb(255 82 82 / 22%);
+}

@@ -1,0 +1,66 @@
+.pr-key-timeline {
+  overflow-y: hidden;
+  overscroll-behavior-x: none;
+  overscroll-behavior-y: auto;
+  position: relative;
+  scrollbar-color: var(--sixtinary-color) transparent;
+}
+
+.pr-key-timeline::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.pr-key-timeline__content {
+  position: relative;
+}
+
+.pr-key-timeline__background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: var(--quaternary-color);
+}
+
+.pr-key-timeline__rows-layer {
+  position: relative;
+  z-index: 1;
+}
+
+.pr-key-timeline__regions-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+}
+
+.pr-key-timeline__row--white,
+.pr-key-timeline__row--black {
+  width: 100%;
+  border: 0.1px solid rgba(0, 0, 0, 0.204);
+  background-color: rgba(255, 255, 255, 0.01);
+  display: block;
+  box-sizing: border-box;
+}
+
+.pr-key-timeline__row--white {
+  opacity: 0.7;
+}
+
+.pr-key-timeline__row--selected {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.pr-key-timeline__row--black-selected {
+  background-color: rgba(255, 255, 255, 0.146);
+}
+
+.pr-key-timeline__row-note-label {
+  font-size: 8px;
+  color: white;
+  margin-left: 10px;
+}

@@ -1,0 +1,115 @@
+.wave-picker {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0;
+  width: 95%;
+  border: 1px solid #324564;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.wave-picker-button {
+  --wave-fg: #a8badc;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid #324564;
+  border-radius: 0;
+  background: linear-gradient(180deg, #17243a 0%, #101a2b 100%);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition:
+    border-color 120ms ease,
+    box-shadow 120ms ease,
+    background-color 120ms ease,
+    opacity 120ms ease;
+  opacity: 0.62;
+}
+
+.wave-picker-button:last-child {
+  border-right: 0;
+}
+
+.wave-picker-button--sine {
+  --wave-fg: #9fc0e6;
+  background: linear-gradient(180deg, #1a2b3f 0%, #112033 100%);
+}
+
+.wave-picker-button--triangle {
+  --wave-fg: #98cfc7;
+  background: linear-gradient(180deg, #1b2f39 0%, #13242d 100%);
+}
+
+.wave-picker-button--sawtooth {
+  --wave-fg: #c3addd;
+  background: linear-gradient(180deg, #2b243a 0%, #1f192c 100%);
+}
+
+.wave-picker-button--square {
+  --wave-fg: #cfbd9c;
+  background: linear-gradient(180deg, #2f2a20 0%, #221e16 100%);
+}
+
+.wave-picker-button--pulse {
+  --wave-fg: #c6d6a0;
+  background: linear-gradient(180deg, #263022 0%, #1a2218 100%);
+}
+
+.wave-picker-button:hover {
+  border-color: #3f5a83;
+}
+
+.wave-picker-button:focus-visible {
+  outline: none;
+  border-color: color-mix(in srgb, var(--node-accent), #8ca8d7 35%);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--node-accent), transparent 74%);
+}
+
+.wave-picker-button.is-active {
+  opacity: 1;
+  filter: brightness(1.16) saturate(1.06);
+}
+
+.wave-picker-icon {
+  width: 15px;
+  height: 14px;
+}
+
+.wave-picker-icon path {
+  fill: none;
+  stroke: var(--wave-fg);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wave-picker-button.is-active.is-animating .wave-picker-icon path {
+  stroke: #ffffff;
+  stroke-dasharray: 18 8;
+  animation: wave-picker-active-flow 0.75s linear infinite;
+}
+
+@keyframes wave-picker-active-flow {
+  to {
+    stroke-dashoffset: -26;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave-picker-button.is-active.is-animating .wave-picker-icon path {
+    animation: none;
+  }
+}
+
+.wave-picker.is-context-target {
+  box-shadow:
+    0 0 0 1.5px color-mix(in srgb, var(--accent), #ffffff 30%),
+    0 0 6px color-mix(in srgb, var(--accent), transparent 60%);
+}
+
+.wave-picker.is-param-automated {
+  box-shadow:
+    0 0 0 1.5px rgb(255 82 82 / 55%),
+    0 0 6px rgb(255 82 82 / 22%);
+}

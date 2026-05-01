@@ -1,0 +1,50 @@
+.ui-slide-button__options-floating {
+  display: flex;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--button-bg, #3a3a3a);
+  border-radius: 4px;
+  box-shadow: 0 2px 16px #000a;
+  z-index: 10000;
+  padding: 6px 12px;
+}
+.ui-slide-button {
+  background-color: var(--button-bg, #3a3a3a);
+  color: var(--ws-buttons-color, #fff);
+  border: 1px solid var(--button-border-color, #555);
+  padding: 6px 12px;
+  font-size: 13px;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.ui-slide-button--lateral-option {
+  opacity: 0.3;
+  background: none;
+}
+
+.ui-slide-button--active {
+  font-weight: bold;
+  background: var(--button-active-bg, #444);
+}
+
+.ui-slide-button--hover {
+  background: var(--button-hover-bg, #666);
+  color: #fff;
+}
+
+.ui-slide-button__label-bar {
+  height: 16px;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: var(--text-color, white);
+  width: 100%;
+}

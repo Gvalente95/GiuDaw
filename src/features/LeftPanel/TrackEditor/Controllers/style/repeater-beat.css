@@ -1,0 +1,28 @@
+.repeater-beat-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 4px 2px;
+}
+
+.repeater-beat-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgb(150 170 210 / 58%);
+  background: rgb(95 112 148 / 38%);
+  box-shadow: inset 0 0 0 1px rgb(10 20 34 / 36%);
+}
+
+.repeater-beat-dot.is-current {
+  border-color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 0 2px rgb(92 182 255 / 26%);
+}
+
+.repeater-beat-dot.is-current.is-pulse {
+  border-color: rgb(255 238 168 / 95%);
+  background: rgb(255 210 98 / 96%);
+  box-shadow: 0 0 0 3px rgb(255 210 98 / 30%);
+}

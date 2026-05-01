@@ -1,0 +1,37 @@
+.pr-playhead {
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  top: 0px;
+  pointer-events: all;
+  background-color: var(--tr-playhead-bg, rgb(255, 255, 255));
+  color: white;
+  z-index: 999999999;
+  cursor: ew-resize;
+  transition: width 0.15s;
+  left: 0;
+  transform: translateX(-50%);
+}
+
+.pr-playhead:hover {
+  width: 8px;
+}
+
+.pr-playhead--selected {
+  width: 4px;
+}
+
+.pr-play-locator__label {
+  left: 4px;
+  display: inline-block;
+  padding: 2px 8px;
+  background: rgba(37, 37, 37, 0.476);
+  color: white;
+  font-family: "Orbitron", "Roboto Mono", "Eurostile", "Bank Gothic", "Segoe UI", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  position: relative;
+  white-space: nowrap;
+}

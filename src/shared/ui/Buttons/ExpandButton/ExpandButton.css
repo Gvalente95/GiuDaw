@@ -1,0 +1,43 @@
+.ui-expand-button {
+  border-radius: 20%;
+  background-color: rgb(73, 112, 197);
+  position: relative;
+  color: var(--text-color, white);
+  pointer-events: all;
+  z-index: 999;
+  width: 10px;
+  height: 10px;
+  font-size: 5px;
+  text-align: center;
+  justify-content: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.ui-expand-button:hover {
+  background-color: rgb(31, 84, 105);
+  border: 1px solid black;
+}
+
+.ui-expand-button__bar {
+  position: absolute;
+  background: #333;
+  border-radius: 2px;
+}
+
+.ui-expand-button__bar--horizontal {
+  width: 60%;
+  height: 3px;
+  left: 20%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ui-expand-button__bar--vertical {
+  height: 60%;
+  width: 3px;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+}

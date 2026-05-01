@@ -1,0 +1,38 @@
+.ui-alerter {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: white;
+  border: 1px solid black;
+  position: fixed;
+  bottom: 80px;
+  right: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  min-width: 400px;
+  z-index: 9999;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.ui-alerter--fade {
+  opacity: 0;
+}
+
+.ui-alerter--info {
+  background-color: purple;
+}
+
+.ui-alerter--success {
+  background-color: rgba(0, 128, 0, 0.239);
+  color: white;
+}
+
+.ui-alerter--warning {
+  background-color: rgb(189, 61, 1);
+  color: white;
+}
+
+.ui-alerter--error {
+  background-color: rgba(255, 0, 0, 0.515);
+  color: white;
+}

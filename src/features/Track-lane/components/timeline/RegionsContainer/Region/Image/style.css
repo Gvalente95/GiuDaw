@@ -1,0 +1,71 @@
+.tr-region__image-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  background-color: red;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.tr-region__image {
+  background-color: rgb(27, 55, 91);
+  pointer-events: none;
+  z-index: 1;
+  display: block;
+  position: absolute;
+  height: 100%;
+  top: 0;
+  object-fit: fill;
+}
+
+.tr-region__fade-overlay--left,
+.tr-region__fade-overlay--right {
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 999;
+  pointer-events: none;
+}
+.tr-region__fade-overlay--right {
+  left: auto;
+  right: 0;
+}
+
+.tr-region__fade-overlay--path,
+.tr-region__fade-overlay--path-ready {
+  z-index: 1;
+  pointer-events: none;
+}
+
+.tr-region__fade-overlay--path-ready:hover {
+  cursor: ns-resize;
+}
+
+.tr-region__fade-overlay--line {
+  z-index: 1;
+  cursor: ns-resize;
+  pointer-events: all;
+}
+
+.tr-region__fade-anchor--left,
+.tr-region__fade-anchor--right {
+  z-index: 10;
+  position: absolute;
+  top: 0px;
+  width: 40px;
+  height: 20px;
+  pointer-events: all;
+  background-color: rgb(255, 255, 255, 0);
+  opacity: 0.5;
+  cursor: crosshair;
+}
+
+.tr-region__fade-anchor--left {
+  left: 0px;
+}
+.tr-region__fade-anchor--right {
+  right: 0px;
+}

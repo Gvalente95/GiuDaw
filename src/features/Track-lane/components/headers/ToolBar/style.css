@@ -1,0 +1,121 @@
+.tr-tool-bar {
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.tr-tool-bar__main {
+  background-color: var(--primary-color);
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: stretch;
+  width: 100%;
+  height: 40px;
+  padding: 2px 0px;
+  gap: 0px;
+}
+
+.tr-tool-bar__expanded {
+  background-color: var(--tertiary-color);
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: stretch;
+  border-top: 1px solid black;
+  height: 80px;
+  width: 100%;
+}
+
+.tr-tool-bar__item {
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+}
+
+.tr-tool-bar__item > div {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  display: flex;
+}
+
+.tr-tool-bar__item > .auto-dropdown {
+  display: grid;
+  --auto-side-width: clamp(12px, 20%, 22px);
+}
+
+.tr-tool-bar__item--solo {
+  flex: 1 1 0;
+}
+
+.tr-tool-bar__item--hide {
+  flex: 1 1 0;
+}
+
+.tr-tool-bar__item--add {
+  flex: 1 1 0;
+}
+
+.tr-tool-bar__item--snap {
+  flex: 1 1 0;
+}
+
+.tr-tool-bar__item--expand {
+  flex: 2 1 0;
+}
+
+.tr-tool-bar__item .button {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  border-radius: 0;
+  padding: 0 8px;
+  font-size: 10px;
+  font-weight: 700;
+  background-color: var(--secondary-color);
+  border-color: var(--panel-border-color);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45),
+    0 1px 0 rgba(0, 0, 0, 0.22);
+}
+
+.tr-tool-bar__item .button:hover {
+  filter: brightness(1.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.5),
+    0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+.tr-tool-bar__item .button:active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 1px rgba(0, 0, 0, 0.42),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.tr-tool-bar__item .ui-toggle-button--on {
+  background-color: var(--quaternary-color);
+}
+
+.tr-tool-bar__item .ui-toggle-button--off {
+  background-color: var(--secondary-color);
+}
+
+.tr-tool-bar__item .ui-dropdown-menu__button,
+.tr-tool-bar__item .ui-toggle-button--on,
+.tr-tool-bar__item .ui-toggle-button--off {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}

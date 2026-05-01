@@ -1,0 +1,59 @@
+.mm-audio-preview__canvas_container {
+  position: absolute;
+  bottom: 20px;
+  left: 3%;
+  width: 94%;
+  height: 100px;
+}
+
+.mm-audio-preview__infobar {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  background-color: rgb(35, 57, 94);
+  width: 100%;
+  height: 20%;
+  left: 0;
+  top: 0;
+  border: 1px solid rgba(0, 0, 0, 0.458);
+  border-bottom: 1px solid black;
+}
+
+.mm-audio-preview__file-path {
+  color: rgba(255, 255, 255, 0.524);
+  font-weight: bold;
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  text-shadow: 0 1px 4px #000;
+  margin: 5px;
+  flex: 2.5;
+}
+
+.mm-audio-preview__duration {
+  position: absolute;
+  right: 5px;
+  z-index: 50;
+  font-size: 11px;
+  padding: 8px 5px;
+  color: #ffffff93;
+  font-weight: 500;
+  pointer-events: none;
+  text-shadow: 0 1px 4px #000;
+  flex: 0.5;
+}
+
+.mm-audio-preview__canvas {
+  background: #00000013;
+  width: 100%;
+  height: 80%;
+  display: block;
+  cursor: ew-resize;
+  border: 1px solid rgba(0, 0, 0, 0.458);
+}

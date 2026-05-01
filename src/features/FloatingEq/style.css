@@ -1,0 +1,25 @@
+.mx-track-column__eq-full {
+  pointer-events: all;
+  position: fixed;
+  z-index: 40;
+  width: 50%;
+  height: 50%;
+  background-color: var(--tertiary-color);
+  border: 4px solid var(--sixtinary-color);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.mx-track-column__eq-full--anchor {
+  cursor: pointer;
+  border: 1px solid black;
+}
+
+.mx-track-column__eq-full--header {
+  width: 100%;
+  height: 20px;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  cursor: grab;
+  pointer-events: all;
+}

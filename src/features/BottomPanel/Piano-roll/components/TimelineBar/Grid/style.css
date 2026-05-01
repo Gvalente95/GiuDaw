@@ -1,0 +1,53 @@
+.pr-grid__line {
+  position: absolute;
+  width: 1;
+  height: 100%;
+  z-index: 1000;
+}
+
+.pr-grid__line--major {
+  width: 1px;
+  z-index: 1000;
+  background: var(--pr-gridline-major-bg, rgba(255, 255, 255, 0.1));
+}
+
+.pr-grid__line--minor {
+  width: 0.5px;
+  height: 10px;
+  z-index: 999;
+  background: var(--pr-gridline-minor-bg, rgba(255, 255, 255, 0.05));
+}
+
+.pr-grid__line--timeline-locator {
+  width: 1px;
+  background: #ffffff;
+  z-index: 999;
+  height: 100%;
+}
+
+.pr-grid__line-label {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 40;
+  color: var(--pr-gridline-label-color, rgb(255, 255, 255));
+  font-family: "Orbitron", "Roboto Mono", "Eurostile", "Bank Gothic", "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  pointer-events: none;
+  z-index: 2000;
+}
+
+.pr-grid__locator-label {
+  left: 4px;
+  display: inline-block;
+  padding: 2px 8px;
+  background: rgba(37, 37, 37, 0.476);
+  color: white;
+  font-size: 13px;
+  position: relative;
+  white-space: nowrap;
+}

@@ -1,0 +1,34 @@
+.ui-pan-button {
+  position: "relative";
+  font-size: 7px;
+  text-align: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+  background-color: rgb(115, 115, 115);
+  border: 4px solid rgba(0, 0, 0, 0.441);
+  display: flex;
+  color: "white";
+  align-items: center;
+  cursor: ns-resize;
+  justify-content: center;
+  margin-right: 10px;
+  pointer-events: block;
+}
+
+.ui-pan-button--selected {
+  background-color: rgb(115, 115, 115);
+  border: 4px solid rgba(0, 0, 0, 1);
+}
+
+.ui-pan-button__selector {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 4px;
+  height: 3px;
+  border-radius: 50%;
+  background: #00ff59;
+  z-index: 2;
+}

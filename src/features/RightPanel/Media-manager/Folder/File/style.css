@@ -1,0 +1,36 @@
+.mm-file {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  border-bottom: 1px solid #000000;
+  background-color: var(--primary-color, #4b4747);
+  transition: background-color 0.2s;
+  color: var(--text-color, rgb(178, 178, 178));
+  position: relative;
+  overflow: hidden;
+}
+.mm-file:hover::after,
+.mm-file--selected::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(33, 150, 243, 0.1);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.mm-file--selected {
+  border-left: 3px solid #2196f3;
+}
+
+.mm-file__label {
+  font-family: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  color: var(--text-color, rgb(178, 178, 178));
+}

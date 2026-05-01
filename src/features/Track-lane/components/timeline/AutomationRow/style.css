@@ -1,0 +1,90 @@
+.tr-automation-row,
+.tr-automation-row-global,
+.tr-automation-row--disabled,
+.tr-automation-row-global-disabled {
+  height: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.104);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.104);
+  position: relative;
+  pointer-events: all;
+  box-sizing: border-box;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.tr-automation-row--global {
+}
+
+.tr-automation-row--disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.tr-automation-row--global-disabled {
+  opacity: 0.5;
+}
+
+.tr-automation-row__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+  cursor: default;
+}
+
+.tr-automation-row__line {
+  fill: none;
+  stroke: rgb(0, 85, 154);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.tr-automation-row__anchor {
+  stroke: rgb(0, 0, 0);
+  fill: white;
+  stroke-width: 1;
+  cursor: grab;
+}
+
+.tr-automation-row__anchor--selected {
+  fill: rgba(116, 186, 255, 0.7);
+  stroke: rgb(168, 220, 255);
+  stroke-width: 1.3;
+}
+
+.tr-automation-row__sel-box {
+  fill: rgba(122, 176, 255, 0.18);
+  stroke: rgba(145, 197, 255, 0.75);
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+.tr-automation-row__anchor:active {
+  cursor: grabbing;
+}
+
+.tr-automation-row__svg {
+  outline: none;
+  background-color: rgba(0, 0, 0, 0);
+}
+
+.tr-automation-row__svg:focus {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.tr-automation-row__info-min,
+.tr-automation-row__info-max {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  font-size: 8px;
+  color: var(--contrast);
+  opacity: 0.5;
+  z-index: 999;
+}
+
+.tr-automation-row__info-min {
+  top: auto;
+  bottom: 5px;
+}

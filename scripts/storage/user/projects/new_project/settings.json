@@ -1,0 +1,848 @@
+{
+  "pixelsPerMs": 0.05,
+  "playheadMs": 0,
+  "isZooming": false,
+  "soloTogState": false,
+  "muteTogState": false,
+  "loopState": false,
+  "loopData": { "start": -2000, "end": 0 },
+  "rowHeights": [86, 86],
+  "headersPanelSize": { "width": 0, "height": 0, "scrollLeft": 0 },
+  "timelineMaxScrollMs": 40000,
+  "showHiddenTracks": false,
+  "toolbarExpandData": { "param": "volume", "shown": false },
+  "enableAutomation": true,
+  "showAuxTracksInTimeline": true,
+  "projectId": -1,
+  "projectName": "new_project",
+  "KeyBinding": [
+    { "key": " ", "fct": "onSpace_Key", "hidden": true, "type": "Toggle" },
+    { "key": "D", "fct": "toggleDebugger_Key", "shift": true, "isConfig": true, "type": "Toggle" },
+    { "key": "Tab", "fct": "onTab_Key", "isConfig": true, "ignSecial": true, "type": "Toggle" },
+    { "key": "Escape", "fct": "onEscape_Key", "ignSecial": true, "type": "Global" },
+    { "key": "z", "fct": "onPreviousAction", "meta": true, "type": "Global" },
+    { "key": "z", "fct": "onNextAction", "meta": true, "shift": true, "type": "Global" },
+    { "key": "x", "fct": "toggleMixer_Key", "isConfig": true, "type": "Toggle" },
+    { "key": "p", "fct": "togglePlayRoll_Key", "isConfig": true, "type": "Toggle" },
+    { "key": "k", "fct": "toggleKeyboard_Key", "meta": true, "shift": true, "isConfig": true, "type": "Toggle" },
+    { "key": "v", "fct": "toggleAutomations_Key", "isConfig": true, "type": "Toggle" },
+    { "key": "h", "fct": "toggleHideSelectedTracks_Key", "type": "Global" },
+    { "key": "H", "fct": "toggleShowHiddenTracks_Key", "shift": true, "type": "Global" },
+    { "key": "h", "fct": "toggleTracksAutomationsShown_Key", "meta": true, "type": "Global" },
+    { "key": "ArrowUp", "fct": "toggleNorthPanel_Key", "hidden": true, "alt": true, "type": "Navigation" },
+    { "key": "ArrowDown", "fct": "toggleBottomPanel_Key", "hidden": true, "alt": true, "type": "Navigation" },
+    { "key": "ArrowLeft", "fct": "toggleWestPanel_Key", "hidden": true, "alt": true, "type": "Navigation" },
+    { "key": "ArrowRight", "fct": "toggleEastPanel_Key", "hidden": true, "alt": true, "type": "Navigation" },
+    { "key": "r", "fct": "toggleRecording_Key", "meta": false, "type": "Toggle" },
+    { "key": "n", "fct": "toggleMetronome_Key", "type": "Toggle" },
+    { "key": "c", "fct": "toggleLoop_Key", "isConfig": true, "type": "Toggle" },
+    { "key": "a", "fct": "selectAll_Key", "ignSecial": true, "type": "Selection" },
+    { "key": "u", "fct": "placeLoopToSelection_Key", "label": "Loop at selected regions", "isConfig": true, "type": "Selection" },
+    { "key": "d", "fct": "dupplicateItem_Key", "isConfig": true, "meta": true, "type": "Edit" },
+    { "key": "i", "fct": "monitorSelectedTracks", "type": "Edit" },
+    { "key": "m", "fct": "muteSelectedTracks_Key", "type": "Edit" },
+    { "key": "s", "fct": "soloSelectedTracks_Key", "meta": false, "type": "Edit" },
+    { "key": "l", "fct": "splitRegions_Key", "isConfig": true, "type": "Edit" },
+    { "key": "q", "fct": "quantizeMidiEvents_Key", "isConfig": true, "type": "Edit" },
+    { "key": "j", "fct": "joinRegions_Key", "isConfig": true, "type": "Edit" },
+    { "key": "c", "fct": "handleCopy_Key", "meta": true, "hidden": true, "type": "Edit" },
+    { "key": "v", "fct": "handlePaste_Key", "meta": true, "hidden": true, "type": "Edit" },
+    { "key": "x", "fct": "handleCut_Key", "meta": true, "isConfig": true, "hidden": false, "type": "Edit" },
+    { "key": "Backspace", "fct": "removeSelectedTracks_Key", "meta": true, "type": "Delete" },
+    { "key": "Backspace", "fct": "handleDelete_Key", "type": "Delete" },
+    { "key": "delete", "fct": "removeSelectedTracks_Key", "meta": true, "type": "Delete" },
+    { "key": "delete", "fct": "handleDelete_Key", "type": "Delete" },
+    { "key": "g", "fct": "scrollToPlayPosition_Key", "isConfig": true, "type": "Navigation" },
+    { "key": "g", "fct": "moveToSelectedStart_Key", "isConfig": true, "ignSecial": true, "type": "Navigation" },
+    { "key": "e", "fct": "moveToSelectedEnd_Key", "isConfig": true, "ignSecial": true, "type": "Navigation" },
+    { "key": "Enter", "fct": "resetPlayPosition_Key", "isConfig": true, "type": "Navigation" },
+    { "key": "ArrowUp", "fct": "navigateArrow_Key", "hidden": true, "ignSecial": true, "type": "Navigation" },
+    { "key": "ArrowDown", "fct": "navigateArrow_Key", "hidden": true, "ignSecial": true, "type": "Navigation" },
+    { "key": "ArrowLeft", "fct": "navigateArrow_Key", "hidden": true, "ignSecial": true, "type": "Navigation" },
+    { "key": "ArrowRight", "fct": "navigateArrow_Key", "hidden": true, "ignSecial": true, "type": "Navigation" },
+    { "key": "0", "isConfig": true, "fct": "moveToBar_Key", "type": "Navigation" },
+    { "key": "1", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "2", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "3", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "4", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "5", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "6", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "7", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "8", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "9", "isConfig": false, "fct": "moveToMarker_Key", "type": "Navigation" },
+    { "key": "s", "fct": "saveProject_Key", "meta": true, "type": "Project" }
+  ],
+  "bpm": 120,
+  "snapBeatFactor": 1,
+  "snapValue": 500,
+  "snapStrength": 0.3,
+  "signature": [4, 4],
+  "scale": "DoM",
+  "schemeTheme": "dark",
+  "BottomPanelSize": 60,
+  "markers": [],
+  "globalAutomations": [
+    {
+      "param": "bpm",
+      "anchors": [
+        { "id": 1, "xNorm": 0, "value": 0.2631578947368421 },
+        { "id": 2, "xNorm": 1, "value": 0.2631578947368421 }
+      ],
+      "min": 20,
+      "max": 400,
+      "isBool": false,
+      "active": false,
+      "color": ""
+    },
+    {
+      "param": "volume",
+      "anchors": [
+        { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+        { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+      ],
+      "min": -48,
+      "max": 6,
+      "isBool": false,
+      "active": false,
+      "color": ""
+    },
+    {
+      "param": "pan",
+      "anchors": [
+        { "id": 1, "xNorm": 0, "value": 0.5 },
+        { "id": 2, "xNorm": 1, "value": 0.5 }
+      ],
+      "min": -1,
+      "max": 1,
+      "isBool": false,
+      "active": false,
+      "color": ""
+    }
+  ],
+  "masterTrack": {
+    "id": 7,
+    "type": "master",
+    "color": "#F5B14C",
+    "label": "Master",
+    "volume": 0,
+    "gain": 0,
+    "isMute": false,
+    "isSolo": false,
+    "isMon": false,
+    "isRecReady": false,
+    "isHidden": false,
+    "isStereo": true,
+    "pan": 0,
+    "sends": [],
+    "midiTransformerModules": [],
+    "effectModules": [],
+    "instrumentModule": null,
+    "inputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+    "outputBusId": "91733373-9bc8-4a31-a873-e817c73175fa",
+    "automations": [
+      {
+        "param": "volume",
+        "anchors": [
+          { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+          { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+        ],
+        "min": -48,
+        "max": 6,
+        "isBool": false,
+        "active": false,
+        "color": "rgb(83, 155, 197)"
+      },
+      {
+        "param": "gain",
+        "anchors": [
+          { "id": 1, "xNorm": 0, "value": 0 },
+          { "id": 2, "xNorm": 1, "value": 0 }
+        ],
+        "min": 0,
+        "max": 32,
+        "isBool": false,
+        "active": false,
+        "color": "rgb(190, 131, 88)"
+      },
+      {
+        "param": "isMute",
+        "anchors": [
+          { "id": 1, "xNorm": 0, "value": 0 },
+          { "id": 2, "xNorm": 1, "value": 0 }
+        ],
+        "min": 0,
+        "max": 1,
+        "isBool": true,
+        "active": false,
+        "color": "rgb(186, 182, 98)"
+      },
+      {
+        "param": "isSolo",
+        "anchors": [
+          { "id": 1, "xNorm": 0, "value": 0 },
+          { "id": 2, "xNorm": 1, "value": 0 }
+        ],
+        "min": 0,
+        "max": 1,
+        "isBool": true,
+        "active": false,
+        "color": "rgb(97, 171, 86)"
+      },
+      {
+        "param": "isMon",
+        "anchors": [
+          { "id": 1, "xNorm": 0, "value": 0 },
+          { "id": 2, "xNorm": 1, "value": 0 }
+        ],
+        "min": 0,
+        "max": 1,
+        "isBool": true,
+        "active": false,
+        "color": "rgb(154, 86, 181)"
+      },
+      {
+        "param": "pan",
+        "anchors": [
+          { "id": 1, "xNorm": 0, "value": 0.5 },
+          { "id": 2, "xNorm": 1, "value": 0.5 }
+        ],
+        "min": -1,
+        "max": 1,
+        "isBool": false,
+        "active": false,
+        "color": "rgb(89, 200, 139)"
+      }
+    ],
+    "editAutoParam": { "param": "volume", "shown": false }
+  },
+  "tracks": [
+    {
+      "id": 1,
+      "type": "audio",
+      "color": "#52C27A",
+      "label": "Audio",
+      "volume": 0,
+      "gain": 1,
+      "isMute": false,
+      "isSolo": false,
+      "isMon": false,
+      "isRecReady": true,
+      "isHidden": false,
+      "isStereo": true,
+      "pan": 0,
+      "sends": [],
+      "midiTransformerModules": [],
+      "effectModules": [],
+      "instrumentModule": null,
+      "inputBusId": "0876a1f2-cf13-45d1-b346-23bedf653cec",
+      "outputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "automations": [
+        {
+          "param": "volume",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+            { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+          ],
+          "min": -48,
+          "max": 6,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(83, 155, 197)"
+        },
+        {
+          "param": "gain",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.03125 },
+            { "id": 2, "xNorm": 1, "value": 0.03125 }
+          ],
+          "min": 0,
+          "max": 32,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(190, 131, 88)"
+        },
+        {
+          "param": "isMute",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(186, 182, 98)"
+        },
+        {
+          "param": "isSolo",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(97, 171, 86)"
+        },
+        {
+          "param": "isMon",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(154, 86, 181)"
+        },
+        {
+          "param": "pan",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.5 },
+            { "id": 2, "xNorm": 1, "value": 0.5 }
+          ],
+          "min": -1,
+          "max": 1,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(89, 200, 139)"
+        }
+      ],
+      "editAutoParam": { "param": "volume", "shown": false }
+    },
+    {
+      "id": 2,
+      "type": "midi",
+      "color": "#A36BFF",
+      "label": "Midi",
+      "volume": 0,
+      "gain": 1,
+      "isMute": false,
+      "isSolo": false,
+      "isMon": false,
+      "isRecReady": true,
+      "isHidden": false,
+      "isStereo": true,
+      "pan": 0,
+      "sends": [],
+      "midiTransformerModules": [],
+      "effectModules": [],
+      "instrumentModule": null,
+      "inputBusId": null,
+      "outputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "automations": [
+        {
+          "param": "volume",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+            { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+          ],
+          "min": -48,
+          "max": 6,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(83, 155, 197)"
+        },
+        {
+          "param": "gain",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.03125 },
+            { "id": 2, "xNorm": 1, "value": 0.03125 }
+          ],
+          "min": 0,
+          "max": 32,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(190, 131, 88)"
+        },
+        {
+          "param": "isMute",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(186, 182, 98)"
+        },
+        {
+          "param": "isSolo",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(97, 171, 86)"
+        },
+        {
+          "param": "isMon",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(154, 86, 181)"
+        },
+        {
+          "param": "pan",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.5 },
+            { "id": 2, "xNorm": 1, "value": 0.5 }
+          ],
+          "min": -1,
+          "max": 1,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(89, 200, 139)"
+        }
+      ],
+      "editAutoParam": { "param": "volume", "shown": false }
+    },
+    {
+      "id": 3,
+      "type": "aux",
+      "color": "#4FA3FF",
+      "label": "Aux",
+      "volume": 0,
+      "gain": 1,
+      "isMute": false,
+      "isSolo": false,
+      "isMon": false,
+      "isRecReady": false,
+      "isHidden": true,
+      "isStereo": true,
+      "pan": 0,
+      "sends": [],
+      "midiTransformerModules": [],
+      "effectModules": [],
+      "instrumentModule": null,
+      "inputBusId": "ed8fa605-121f-4aa3-a86b-2d76221d8775",
+      "outputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "automations": [
+        {
+          "param": "volume",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+            { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+          ],
+          "min": -48,
+          "max": 6,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(83, 155, 197)"
+        },
+        {
+          "param": "gain",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.03125 },
+            { "id": 2, "xNorm": 1, "value": 0.03125 }
+          ],
+          "min": 0,
+          "max": 32,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(190, 131, 88)"
+        },
+        {
+          "param": "isMute",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(186, 182, 98)"
+        },
+        {
+          "param": "isSolo",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(97, 171, 86)"
+        },
+        {
+          "param": "isMon",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(154, 86, 181)"
+        },
+        {
+          "param": "pan",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.5 },
+            { "id": 2, "xNorm": 1, "value": 0.5 }
+          ],
+          "min": -1,
+          "max": 1,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(89, 200, 139)"
+        }
+      ],
+      "editAutoParam": { "param": "volume", "shown": false }
+    },
+    {
+      "id": 4,
+      "type": "aux",
+      "color": "#4FA3FF",
+      "label": "Aux",
+      "volume": 0,
+      "gain": 1,
+      "isMute": false,
+      "isSolo": false,
+      "isMon": false,
+      "isRecReady": false,
+      "isHidden": true,
+      "isStereo": true,
+      "pan": 0,
+      "sends": [],
+      "midiTransformerModules": [],
+      "effectModules": [],
+      "instrumentModule": null,
+      "inputBusId": "f5e7da26-119d-4a92-831d-5234bacd94cd",
+      "outputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "automations": [
+        {
+          "param": "volume",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+            { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+          ],
+          "min": -48,
+          "max": 6,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(83, 155, 197)"
+        },
+        {
+          "param": "gain",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.03125 },
+            { "id": 2, "xNorm": 1, "value": 0.03125 }
+          ],
+          "min": 0,
+          "max": 32,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(190, 131, 88)"
+        },
+        {
+          "param": "isMute",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(186, 182, 98)"
+        },
+        {
+          "param": "isSolo",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(97, 171, 86)"
+        },
+        {
+          "param": "isMon",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(154, 86, 181)"
+        },
+        {
+          "param": "pan",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.5 },
+            { "id": 2, "xNorm": 1, "value": 0.5 }
+          ],
+          "min": -1,
+          "max": 1,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(89, 200, 139)"
+        }
+      ],
+      "editAutoParam": { "param": "volume", "shown": false }
+    },
+    {
+      "id": 5,
+      "type": "aux",
+      "color": "#4FA3FF",
+      "label": "Aux",
+      "volume": 0,
+      "gain": 1,
+      "isMute": false,
+      "isSolo": false,
+      "isMon": false,
+      "isRecReady": false,
+      "isHidden": true,
+      "isStereo": true,
+      "pan": 0,
+      "sends": [],
+      "midiTransformerModules": [],
+      "effectModules": [],
+      "instrumentModule": null,
+      "inputBusId": "31e65a0d-23c3-4b71-befd-09af9fc10ec1",
+      "outputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "automations": [
+        {
+          "param": "volume",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+            { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+          ],
+          "min": -48,
+          "max": 6,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(83, 155, 197)"
+        },
+        {
+          "param": "gain",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.03125 },
+            { "id": 2, "xNorm": 1, "value": 0.03125 }
+          ],
+          "min": 0,
+          "max": 32,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(190, 131, 88)"
+        },
+        {
+          "param": "isMute",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(186, 182, 98)"
+        },
+        {
+          "param": "isSolo",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(97, 171, 86)"
+        },
+        {
+          "param": "isMon",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(154, 86, 181)"
+        },
+        {
+          "param": "pan",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.5 },
+            { "id": 2, "xNorm": 1, "value": 0.5 }
+          ],
+          "min": -1,
+          "max": 1,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(89, 200, 139)"
+        }
+      ],
+      "editAutoParam": { "param": "volume", "shown": false }
+    },
+    {
+      "id": 6,
+      "type": "aux",
+      "color": "#4FA3FF",
+      "label": "Aux",
+      "volume": 0,
+      "gain": 1,
+      "isMute": false,
+      "isSolo": false,
+      "isMon": false,
+      "isRecReady": false,
+      "isHidden": true,
+      "isStereo": true,
+      "pan": 0,
+      "sends": [],
+      "midiTransformerModules": [],
+      "effectModules": [],
+      "instrumentModule": null,
+      "inputBusId": "98379f48-3cb1-4bbe-af35-e29ade6d9864",
+      "outputBusId": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "automations": [
+        {
+          "param": "volume",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.8888888888888888 },
+            { "id": 2, "xNorm": 1, "value": 0.8888888888888888 }
+          ],
+          "min": -48,
+          "max": 6,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(83, 155, 197)"
+        },
+        {
+          "param": "gain",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.03125 },
+            { "id": 2, "xNorm": 1, "value": 0.03125 }
+          ],
+          "min": 0,
+          "max": 32,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(190, 131, 88)"
+        },
+        {
+          "param": "isMute",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(186, 182, 98)"
+        },
+        {
+          "param": "isSolo",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(97, 171, 86)"
+        },
+        {
+          "param": "isMon",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0 },
+            { "id": 2, "xNorm": 1, "value": 0 }
+          ],
+          "min": 0,
+          "max": 1,
+          "isBool": true,
+          "active": false,
+          "color": "rgb(154, 86, 181)"
+        },
+        {
+          "param": "pan",
+          "anchors": [
+            { "id": 1, "xNorm": 0, "value": 0.5 },
+            { "id": 2, "xNorm": 1, "value": 0.5 }
+          ],
+          "min": -1,
+          "max": 1,
+          "isBool": false,
+          "active": false,
+          "color": "rgb(89, 200, 139)"
+        }
+      ],
+      "editAutoParam": { "param": "volume", "shown": false }
+    }
+  ],
+  "regions": [],
+  "midiEvents": [],
+  "buses": [
+    {
+      "id": "ba0773b7-8668-4d0e-ae72-29b88f1ca5f8",
+      "name": "master",
+      "channels": 2,
+      "gain": 0,
+      "mute": false,
+      "inputs": [
+        { "kind": "track", "trackId": 1 },
+        { "kind": "track", "trackId": 2 },
+        { "kind": "track", "trackId": 3 },
+        { "kind": "track", "trackId": 4 },
+        { "kind": "track", "trackId": 5 },
+        { "kind": "track", "trackId": 6 }
+      ],
+      "outputs": [{ "kind": "track", "trackId": 7 }]
+    },
+    { "id": "ed8fa605-121f-4aa3-a86b-2d76221d8775", "name": "bus_0", "channels": 2, "gain": 0, "mute": false, "inputs": [], "outputs": [{ "kind": "track", "trackId": 3 }] },
+    { "id": "f5e7da26-119d-4a92-831d-5234bacd94cd", "name": "bus_1", "channels": 2, "gain": 0, "mute": false, "inputs": [], "outputs": [{ "kind": "track", "trackId": 4 }] },
+    { "id": "31e65a0d-23c3-4b71-befd-09af9fc10ec1", "name": "bus_2", "channels": 2, "gain": 0, "mute": false, "inputs": [], "outputs": [{ "kind": "track", "trackId": 5 }] },
+    { "id": "98379f48-3cb1-4bbe-af35-e29ade6d9864", "name": "bus_3", "channels": 2, "gain": 0, "mute": false, "inputs": [], "outputs": [{ "kind": "track", "trackId": 6 }] },
+    {
+      "id": "0876a1f2-cf13-45d1-b346-23bedf653cec",
+      "name": "Stereo In 1-2",
+      "channels": 2,
+      "gain": 0,
+      "mute": false,
+      "inputs": [{ "kind": "hardware-in", "pair": { "l": 1, "r": 2 } }],
+      "outputs": [{ "kind": "track", "trackId": 1 }]
+    },
+    {
+      "id": "91733373-9bc8-4a31-a873-e817c73175fa",
+      "name": "Stereo Out 1-2",
+      "channels": 2,
+      "gain": 0,
+      "mute": false,
+      "inputs": [{ "kind": "track", "trackId": 7 }],
+      "outputs": [{ "kind": "hardware-out", "pair": { "l": 1, "r": 2 } }]
+    }
+  ],
+  "prPlayheadPosition": 0,
+  "prPixelsPerMs": 0.1,
+  "prRowHeight": 40,
+  "regionLockId": null,
+  "prSnapBeatFactor": 0.5,
+  "prSnapValue": 250,
+  "prQuantizeFactor": 1,
+  "prKeyboardActive": false,
+  "prKeyboardOctave": 4,
+  "prKeyboardCollapsed": true
+}

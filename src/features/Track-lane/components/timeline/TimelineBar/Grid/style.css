@@ -1,0 +1,81 @@
+.tr-grid {
+  position: "relative";
+  left: 0;
+  top: 0;
+  height: "100%";
+  pointer-events: "none";
+  z-index: 0;
+  color: var(--contrast);
+}
+
+.tr-grid__separator {
+  position: absolute;
+  top: 0;
+  width: 10px;
+  background: #bbbbbb31;
+  height: 100%;
+  pointer-events: none;
+  z-index: 99999;
+}
+
+.tr-grid__line-label {
+  position: absolute;
+  top: 0px;
+  left: 5px;
+  width: 40;
+  color: var(--contrast);
+  font-size: 10px;
+  text-align: center;
+  pointer-events: none;
+  z-index: 2000;
+  filter: brightness(2);
+}
+
+.tr-grid__line {
+  position: absolute;
+  width: 1;
+  z-index: 1000;
+  top: -20px;
+  pointer-events: none;
+}
+
+.tr-grid__line--timeline-locator {
+  width: 1px;
+  background: #ffffff;
+  z-index: 999;
+  height: 100%;
+  top: -20px;
+}
+
+.tr-grid__line--major {
+  width: 1px;
+  z-index: 1000;
+  background: linear-gradient(to bottom, var(--contrast) 40px, rgba(var(--contrast-rgb), 0.3) 40px);
+  opacity: 0.5;
+}
+
+.tr-grid__line--major::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--contrast);
+  opacity: 0.1;
+}
+
+.tr-grid__line--minor {
+  width: 1px;
+  height: 20px;
+  z-index: 999;
+  background: linear-gradient(to bottom, var(--contrast) 20px, rgba(var(--contrast-rgb), 0.3) 20px);
+  top: 0px;
+  width: 1;
+  opacity: 0.3;
+}
+
+.tr-grid__record-range {
+  height: 10;
+  position: "absolute";
+  top: 0;
+  z-index: 2;
+  pointer-events: "none";
+}

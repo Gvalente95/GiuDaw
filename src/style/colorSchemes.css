@@ -1,0 +1,112 @@
+:root {
+  --primary-color: #b8b8b8;
+  --secondary-color: #969696;
+  --tertiary-color: #747474;
+  --quaternary-color: #535353;
+  --quintinary-color: #434343;
+  --sixtinary-color: #323232;
+
+  --contrast: black;
+  --contrast-rgb: 0, 0, 0;
+  --no-contrast: rgb(255, 255, 255);
+
+  --panel-focused: 1px solid var(--contrast);
+  --panel-focusable: 1px solid rgb(0, 0, 0, 0);
+
+  --panel-bg-raised: var(--tertiary-color);
+  --panel-bg: var(--quaternary-color);
+  --panel-bg-deep: var(--sixtinary-color);
+  --panel-border-color: var(--sixtinary-color);
+}
+
+:root,
+.theme-purple,
+.theme-blue,
+.theme-dark,
+.theme-white,
+.theme-green {
+  --panel-bg: var(--quaternary-color, #535353);
+  --panel-bg-raised: var(--tertiary-color, #747474);
+  --panel-bg-deep: var(--sixtinary-color, #323232);
+  --panel-border-color: var(--sixtinary-color, #323232);
+  --side-panel-bg: var(--quaternary-color, #646464);
+  --track-header-bg: var(--tertiary-color, #646464);
+
+  --panel-focused: 1px solid white;
+  --panel-focusable: 1px solid rgb(0, 0, 0, 0);
+
+  --button-bg: var(--secondary-color, #969696);
+  --button-hover-bg: var(--primary-color, #b8b8b8);
+  --button-active-bg: var(--tertiary-color, #747474);
+  --button-border-color: var(--quaternary-color, #535353);
+
+  --input-bg: var(--tertiary-color, #747474);
+  --input-border-color: var(--quaternary-color, #535353);
+  --focus-ring-color: var(--primary-color, #b8b8b8);
+  --text-color: var(--contrast, #111111);
+}
+
+.theme-purple {
+  --primary-color: #f0e5ff;
+  --secondary-color: #d8b8ff;
+  --tertiary-color: #b987ef;
+  --quaternary-color: #8f5cc9;
+  --quintinary-color: #7647ab;
+  --sixtinary-color: #64348f;
+
+  --contrast: black;
+  --contrast-rgb: 0, 0, 0;
+  --no-contrast: white;
+}
+
+.theme-blue {
+  --primary-color: #e7f3ff;
+  --secondary-color: #b9dcff;
+  --tertiary-color: #7fbfff;
+  --quaternary-color: #4f93d6;
+  --quintinary-color: #3d79b8;
+  --sixtinary-color: #2b5f98;
+
+  --contrast: black;
+  --contrast-rgb: 255, 255, 255;
+  --no-contrast: white;
+}
+
+.theme-dark {
+  --primary-color: #4b5668;
+  --secondary-color: #3a4352;
+  --tertiary-color: #2b323d;
+  --quaternary-color: #1f242d;
+  --quintinary-color: #1a1f26;
+  --sixtinary-color: #14181e;
+
+  --contrast: rgb(173, 173, 173);
+  --contrast-rgb: 173, 173, 173;
+  --no-contrast: black;
+}
+
+.theme-white {
+  --primary-color: #ffffff;
+  --secondary-color: #f1f1f1;
+  --tertiary-color: #dcdcdc;
+  --quaternary-color: #b8b8b8;
+  --quintinary-color: #a1a1a1;
+  --sixtinary-color: #8a8a8a;
+
+  --contrast: black;
+  --contrast-rgb: 0, 0, 0;
+  --no-contrast: white;
+}
+
+.theme-green {
+  --primary-color: #ddf7e5;
+  --secondary-color: #93caa4;
+  --tertiary-color: #4c8b60;
+  --quaternary-color: #296440;
+  --quintinary-color: #1c5431;
+  --sixtinary-color: #1a472a;
+
+  --contrast: rgb(6, 52, 17);
+  --contrast-rgb: 6, 52, 17;
+  --no-contrast: white;
+}

@@ -1,0 +1,7 @@
+.mm-dragged-region {
+  width: 200px;
+  height: 40px;
+  position: fixed;
+  pointer-events: none;
+  z-index: 1;
+}

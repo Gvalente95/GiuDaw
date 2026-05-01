@@ -1,0 +1,68 @@
+{
+  "name": "web_sequencer_layout",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@headlessui/react": "^2.2.9",
+    "@reduxjs/toolkit": "^2.11.2",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/user-event": "^13.2.1",
+    "@types/deep-diff": "^1.0.5",
+    "@types/lodash.isequal": "^4.5.8",
+    "audiobuffer-to-wav": "^1.0.0",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.6",
+    "deep-diff": "^1.0.2",
+    "express": "^5.2.1",
+    "html2canvas": "^1.4.1",
+    "isEqual": "^1.0.3",
+    "lodash.isequal": "^4.5.0",
+    "multer": "^2.1.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-draggable": "^4.5.0",
+    "react-redux": "^9.2.0",
+    "react-resizable-panels": "^4.6.4",
+    "react-scripts": "^5.0.1",
+    "redux": "^5.0.1",
+    "tone": "^15.1.22",
+    "web-vitals": "^2.1.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "dev": "concurrently \"node server.js\" \"react-scripts start\"",
+    "loc": "find src -type f \\( -name \"*.ts\" -o -name \"*.tsx\" -o -name \"*.js\" -o -name \"*.jsx\" \\) -print0 | xargs -0 wc -l",
+    "dependency-test": "npx madge --circular --extensions ts ./src"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.3.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "jest": "^30.2.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,28 @@
+
+#track-lane__full {
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  display: block;
+  box-sizing: border-box;
+}
+
+.track-lane__resize-handle {
+  width: 4px;
+  min-width: 4px;
+  height: 100%;
+  align-self: stretch;
+  cursor: col-resize;
+  background: transparent;
+  z-index: 3;
+}
+
+.track-lane__separator {
+  width: 8px;
+  min-width: 8px;
+  background: linear-gradient(to right, var(--quaternary-color), rgba(0, 0, 0, 0.32));
+  height: 100%;
+  align-self: stretch;
+  z-index: 2;
+  pointer-events: none;
+}

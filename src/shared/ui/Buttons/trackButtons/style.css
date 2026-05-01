@@ -1,0 +1,88 @@
+.tr-header__button {
+  background-color: var(--secondary-color);
+  color: var(--text-color, white);
+  width: 100%;
+  height: 50%;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--panel-border-color);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45),
+    0 1px 0 rgba(0, 0, 0, 0.22);
+  transition:
+    filter 120ms ease,
+    box-shadow 120ms ease,
+    transform 80ms ease;
+}
+
+.tr-header__button:hover {
+  filter: brightness(1.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.5),
+    0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+.tr-header__button:active {
+  transform: translateY(1px);
+  box-shadow:
+    inset 0 1px 1px rgba(0, 0, 0, 0.42),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.tr-header__button--stack {
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.tr-header__button--solo-off {
+  color: var(--text-color);
+  background-color: var(--panel-bg-raised);
+}
+
+.tr-header__button--solo-on {
+  color: #404040;
+  background-color: #2e953c;
+}
+
+.tr-header__button--solo-disabled {
+  opacity: 0.3;
+}
+
+.tr-header__button--mute-off {
+  color: #ffffff;
+  background-color: var(--panel-bg-raised);
+  border-bottom: 1px solid var(--panel-border-color);
+}
+.tr-header__button--mute-on {
+  color: #ffffff;
+  background-color: #83742e;
+  border-bottom: 1px solid var(--panel-border-color);
+}
+
+.tr-header__button--monitor-off {
+  color: #ffffff;
+  background-color: var(--panel-bg-raised);
+}
+.tr-header__button--monitor-on {
+  color: #404040;
+  background-color: #86512a;
+}
+
+.tr-header__button--record-off {
+  color: #ffffff;
+  background-color: var(--panel-bg-raised);
+  border-bottom: 1px solid var(--panel-border-color);
+}
+.tr-header__button--record-on {
+  color: #ffffff;
+  background-color: #7d3e3e;
+  border-bottom: 1px solid var(--panel-border-color);
+}

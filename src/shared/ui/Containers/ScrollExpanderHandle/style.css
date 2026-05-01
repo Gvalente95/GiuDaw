@@ -1,0 +1,38 @@
+.ui-scroll-expander {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  cursor: ew-resize;
+  z-index: 10;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ui-scroll-expander__bar {
+  height: 999px;
+  width: 5px;
+  background-color: black;
+  pointer-events: all;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 99999;
+}
+
+.ui-scroll-expander__triangle {
+  width: 0;
+  height: 0;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-right: 12px solid #fff;
+  margin-top: 4px;
+  margin-bottom: 8px;
+  position: absolute;
+  left: -12px;
+  top: 0;
+}

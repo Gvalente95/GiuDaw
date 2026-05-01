@@ -1,0 +1,21 @@
+.ui-close-button {
+  border-radius: 50%;
+  background-color: rgb(197, 73, 73);
+  position: relative;
+  color: var(--text-color, white);
+  pointer-events: all;
+  z-index: 999;
+  width: 10px;
+  height: 10px;
+  font-size: 5px;
+  text-align: center;
+  justify-content: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.ui-close-button:hover {
+  background-color: rgb(161, 57, 57);
+  border: 1px solid black;
+}

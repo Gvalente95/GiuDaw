@@ -1,0 +1,45 @@
+.pr-loop-bar {
+  height: 20px;
+  width: 100%;
+  background: repeating-linear-gradient(-45deg, rgba(6, 6, 6, 0) 0px, rgba(6, 6, 6, 0) 5px, rgba(120, 120, 120, 0.5) 5px, rgba(120, 120, 120, 0.5) 10px);
+  top: 0;
+  z-index: 2;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.pr-loop-bar__section {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+
+.pr-loop-bar__section--active {
+  background-color: rgba(255, 230, 1, 0.8);
+  cursor: grab;
+}
+
+.pr-loop-bar__section--inactive {
+  background-color: rgba(255, 230, 0, 0.177);
+}
+
+.pr-loop-bar__resizer {
+  position: absolute;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0);
+  width: 8px;
+  cursor: ew-resize;
+  z-index: 0;
+  pointer-events: all;
+}
+
+.pr-loop-bar__resizer--left {
+  left: 0;
+  top: 0;
+}
+
+.pr-loop-bar__resizer--right {
+  right: 0;
+  top: 0;
+}

@@ -1,0 +1,114 @@
+.ui-vu-meter {
+  height: 80px;
+  width: fit-content;
+  margin-right: 20px;
+  gap: 0;
+  display: flex;
+  align-items: center;
+}
+
+.ui-vu-meter__bar,
+.ui-vu-meter__bar--filled {
+  width: 5px;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+}
+
+.ui-vu-meter__bar {
+  position: relative;
+  width: 6px;
+  height: 100%;
+  background: #222;
+  overflow: hidden;
+}
+
+.ui-vu-meter__bar--filled-container,
+.ui-vu-meter__bar--filled {
+  position: absolute;
+  width: 60%;
+  left: 1px;
+  right: 0px;
+  bottom: 0px;
+  z-index: 2;
+}
+
+.ui-vu-meter__bar--filled-container {
+  height: 100%;
+  background: linear-gradient(to top, rgb(82, 195, 82) 0%, rgb(82, 195, 82) 70%, orange 85%, red 100%);
+  /* background: red; */
+  z-index: 1;
+}
+
+.ui-vu-meter__peak-r,
+.ui-vu-meter__peak-l {
+  margin-left: 1px;
+  width: 60%;
+  height: 1px;
+  position: absolute;
+  overflow: hidden;
+  background-color: red;
+  z-index: 3;
+}
+.ui-vu-meter__peak-r {
+  left: 0;
+}
+.ui-vu-meter__peak-r {
+  right: 0;
+}
+
+.ui-vu-meter__step-line--container {
+  position: absolute;
+  background: transparent;
+  z-index: 9;
+  bottom: 0px;
+  right: 24px;
+  width: 8px;
+}
+
+.ui-vu-meter__step-line,
+.ui-vu-meter__step-line--value {
+  position: absolute;
+  width: 1px;
+  height: 0.5px;
+  right: 8px;
+  background-color: rgba(255, 255, 255, 0.23);
+}
+
+.ui-vu-meter__step-line--value {
+  width: 3px;
+}
+
+.ui-vu-meter__step-line--label {
+  position: absolute;
+  right: 5px;
+  top: -3px;
+  font-size: 6px;
+  color: rgba(255, 255, 255, 0.5);
+  white-space: pre;
+  text-align: right;
+  min-width: 2.5ch;
+  display: inline-block;
+  font-family: monospace, "SF Mono", "Menlo", "Consolas", "Liberation Mono", "Courier", monospace;
+}
+
+.ui-vu-meter__peak-button,
+.ui-vu-meter__peak-button--empty {
+  position: absolute;
+  top: 0px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.455);
+  width: 30px;
+  text-align: center;
+  height: 20px;
+  color: white;
+  border-radius: 5px;
+  font-size: 9px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ui-vu-meter__peak-button:hover {
+  cursor: pointer;
+}

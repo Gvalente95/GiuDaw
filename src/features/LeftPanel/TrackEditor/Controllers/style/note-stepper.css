@@ -1,0 +1,32 @@
+.note-value-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.note-octave-step-button {
+  width: 18px;
+  min-width: 18px;
+  height: 22px;
+  border: 1px solid rgb(93 113 154 / 42%);
+  border-radius: 6px;
+  padding: 0;
+  background: rgb(18 27 45 / 74%);
+  color: #dce8ff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.note-octave-step-button:hover:not(:disabled) {
+  border-color: #3f5a83;
+}
+
+.note-octave-step-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

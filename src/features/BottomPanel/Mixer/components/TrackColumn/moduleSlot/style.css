@@ -1,0 +1,44 @@
+.mx-track-column__slot {
+  text-align: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.025) 0%, rgba(0, 0, 0, 0.06) 100%), rgba(255, 255, 255, 0.2);
+  width: 100%;
+  height: 18px;
+  box-sizing: border-box;
+  user-select: none;
+  line-height: 18px;
+  color: black;
+  transition:
+    filter 120ms ease,
+    transform 120ms ease,
+    background-color 120ms ease;
+}
+
+.mx-track-column__slot--option-bar {
+  width: 20%;
+}
+
+.mx-track-column__slot_scroll-button {
+  width: 20%;
+  background-color: var(--tertiary-color);
+}
+
+.mx-track-column__slot--disabled {
+  opacity: 0.55;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.mx-track-column__slot--empty {
+  opacity: 0.63;
+  cursor: pointer;
+}
+
+.mx-track-column__slot:hover:not(.mx-track-column__slot--disabled, .mx-track-column__slot--no-track) {
+  color: white;
+  background: rgba(170, 170, 170, 0.2);
+}
+
+.mx-track-column__slot:hover:not(.mx-track-column__slot--empty, .mx-track-column__slot--disabled, .mx-track-column__slot--no-track) {
+  color: white;
+  background: rgba(240, 240, 240, 0.2);
+}

@@ -1,0 +1,56 @@
+.mm-folder--depth-0 {
+  background: var(--tertiary-color, #414345);
+}
+.mm-folder--depth-1 {
+  background: var(--tertiary-color, #414345);
+}
+.mm-folder--depth-2 {
+  background: var(--tertiary-color, #414345);
+}
+.mm-folder--depth-3 {
+  background: var(--tertiary-color, #414345);
+}
+.mm-folder--depth-4 {
+  background: var(--tertiary-color, #414345);
+}
+.mm-folder {
+  width: 100%;
+}
+
+.mm-folder__header {
+  font-weight: bold;
+  font-family: inherit;
+  padding: 6px 12px;
+  font-size: 15px;
+  letter-spacing: inherit;
+  cursor: pointer;
+  background-color: var(--tertiary-color, #414345);
+  border-bottom: 1px solid #000000;
+  transition: background-color 0.2s;
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+.mm-folder__header:hover::after,
+.mm-folder__header--open::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--secondary-color);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.mm-folder__children {
+  margin-left: 16px;
+  border-left: 2px solid #000000;
+}
+
+.mm-folder__label {
+  position: relative;
+  z-index: 1;
+  font-family: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  color: var(--text-color, rgb(228, 228, 228));
+}

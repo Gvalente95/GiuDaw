@@ -1,0 +1,65 @@
+.PanSlider {
+  font-size: 12px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  border: 1px solid var(--panel-border-color);
+  border-radius: 2px;
+  background: linear-gradient(to right, rgba(90, 150, 255, 0.22) 0%, rgba(90, 150, 255, 0.1) 50%, rgba(255, 176, 92, 0.1) 100%), var(--panel-bg-raised);
+  display: flex;
+  flex-direction: row;
+  cursor: ew-resize;
+}
+
+.PanSlider__value {
+  position: absolute;
+  top: 1px;
+  bottom: 1px;
+  background: green;
+  border-radius: 1px;
+  pointer-events: none;
+  opacity: 0.8;
+}
+
+.PanSlider__knob {
+  position: absolute;
+  top: 0px;
+  bottom: 0px;
+  width: 3px;
+  transform: translateX(-50%);
+  background: var(--contrast);
+  border-radius: 1px;
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.PanSlider__labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  color: var(--text-color, white);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.PanSlider__label {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.55);
+}
+
+.PanSlider__label--left {
+  left: 4px;
+}
+
+.PanSlider__label--center {
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.PanSlider__label--right {
+  right: 4px;
+}

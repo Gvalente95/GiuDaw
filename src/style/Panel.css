@@ -1,0 +1,175 @@
+.PanelItem {
+  min-height: 0;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  overflow: visible;
+}
+
+.panel_full {
+  display: flex;
+  align-items: center;
+  overflow: visible;
+}
+
+.panel {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.panel--focusable {
+  filter: brightness(0.95);
+}
+
+.panel--focused {
+  position: relative;
+  z-index: 40;
+  filter: brightness(1.03);
+}
+
+.ContentPanel {
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.SettingsPanel,
+.TransportBarPanel,
+.TrackLane,
+.PianoRollPanel,
+.RoutingPanel,
+.MediaManagerPanel {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.18),
+    0 0 0 1px rgba(0, 0, 0, 0.16),
+    0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.SettingsPanel {
+  background-color: var(--settings-panel-bg, var(--sixtinary-color));
+  border-bottom: 1px solid rgba(0, 0, 0, 0.253);
+}
+.TransportBarPanel {
+  background-color: var(--transport-bar-panel-bg, var(--quintinary-color));
+  position: relative;
+  z-index: 30;
+}
+
+.TransportBarPanel::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -10px;
+  height: 10px;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0));
+  z-index: 31;
+}
+
+.TransportBarPanel + .ContentPanel {
+  position: relative;
+}
+
+.TransportBarPanel + .ContentPanel::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 10px;
+  pointer-events: none;
+  z-index: 26;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0));
+}
+.TrackLane {
+  background-color: var(--track-panel-bg, var(--panel-bg));
+  position: relative;
+  z-index: 1;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.36),
+    0 0 0 1px rgba(0, 0, 0, 0.32),
+    0 4px 10px rgba(0, 0, 0, 0.2),
+    inset 0 -12px 14px -12px rgba(0, 0, 0, 0.52);
+}
+
+.TrackLane::before,
+.TrackLane::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.TrackLane::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0));
+}
+
+.TrackLane::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0));
+}
+
+.TrackLane.panel--focused::before,
+.TrackLane.panel--focused::after {
+  opacity: 0.45;
+}
+
+.PianoRollPanel {
+  background-color: var(--piano-roll-panel-bg, var(--quintinary-color));
+  position: relative;
+  z-index: 2;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.04),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.18),
+    0 0 0 1px rgba(0, 0, 0, 0.16),
+    0 4px 10px rgba(0, 0, 0, 0.1),
+    0 -10px 14px rgba(0, 0, 0, 0.2);
+}
+
+.PianoRollPanel::before,
+.PianoRollPanel::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.PianoRollPanel::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0));
+}
+
+.PianoRollPanel::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0));
+}
+
+.RoutingPanel {
+  background-color: var(--project-bar-panel-bg, var(--side-panel-bg, var(--panel-bg-raised)));
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  z-index: 3;
+}
+
+.MediaManagerPanel {
+  background-color: var(--media-manager-panel-bg, var(--side-panel-bg, var(--panel-bg-raised)));
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 3;
+}

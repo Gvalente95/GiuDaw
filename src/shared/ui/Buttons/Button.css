@@ -1,0 +1,90 @@
+.button {
+  background: var(--button-bg, #3a3a3a);
+  color: var(--text-color, white);
+  border: 1px solid var(--button-border-color, #555);
+  padding: 4px 6px;
+  min-height: 12px;
+  min-width: 12px;
+  height: 36px;
+  font-family: "Orbitron", "Roboto Mono", "Eurostile", "Bank Gothic", "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  border-radius: 4px;
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.08s;
+  z-index: 999999;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.35),
+    0 0 0 1px var(--button-border-color, #555),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.25);
+}
+
+.button img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.button--on {
+  transition:
+    background-color 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.08s;
+  background-color: var(--button-active-bg, #2a2a2a);
+  border: 1px solid var(--button-border-color, #555);
+  color: var(--text-color, white);
+  padding: 6px 12px;
+  min-height: 36px;
+  height: 36px;
+  min-width: 48px;
+  font-family: "Orbitron", "Roboto Mono", "Eurostile", "Bank Gothic", "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  border-radius: 4px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.4),
+    0 0 0 1px var(--button-border-color, #555),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.35);
+}
+
+.button:hover {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 36%, rgba(0, 0, 0, 0.08) 100%);
+}
+
+.button:active {
+  background-color: var(--button-active-bg, #2a2a2a);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.06) 0%, rgba(0, 0, 0, 0.12) 100%);
+  transform: translateY(1px);
+  box-shadow:
+    0 0 0 1px var(--button-border-color, #555),
+    inset 0 2px 3px rgba(0, 0, 0, 0.35),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.button:focus,
+.button:focus-visible,
+.button--on:focus,
+.button--on:focus-visible {
+  outline: none;
+}

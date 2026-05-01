@@ -1,0 +1,6 @@
+.ui-sel-box {
+  position: absolute;
+  border: 1px solid #2196f3;
+  background: rgba(33, 150, 243, 0.1);
+  z-index: 10000000;
+}

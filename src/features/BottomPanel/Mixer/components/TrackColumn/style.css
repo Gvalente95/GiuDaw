@@ -1,0 +1,135 @@
+.mx-track-column {
+  --mx-col-border: rgba(var(--track-color), 0.3);
+  --mx-col-separator: rgba(255, 255, 255, 0.08);
+  --mx-col-label: rgba(255, 255, 255, 0.75);
+  height: 100%;
+  flex: 0 0 103px;
+  background: linear-gradient(180deg, rgba(var(--track-color), 0.5) 0%, rgba(0, 0, 0, 0.14) 100%), var(--tertiary-color);
+
+  border: 1px solid var(--mx-col-border);
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 8px 16px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: 20px 50px 0.3fr 30px 0.7fr 0.4fr 20px 1fr 20px 20px 20px 20px;
+  overflow: hidden;
+}
+
+.mx-track-column--selected {
+  background: linear-gradient(180deg, rgba(var(--track-color), 1) 0%, rgba(0, 0, 0, 0.14) 100%), var(--tertiary-color);
+
+  filter: none;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 12px 24px rgba(0, 0, 0, 0.28);
+}
+
+.mx-track-column__header {
+  margin-top: 2px;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+.mx-track-column__section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  user-select: none;
+}
+
+.mx-track-column__eq-slot {
+  margin: 2px;
+  width: 90%;
+  height: 30px;
+  border-radius: 4px;
+}
+
+.mx-track-column__eq-slot {
+  background-color: rgba(0, 0, 0, 0.14);
+  pointer-events: all;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+
+.mx-track-column__eq-slot:hover {
+  border: 1px solid rgba(255, 255, 255, 0.67);
+}
+
+.mx-track-column__section--instrument,
+.mx-track-column__section--effects,
+.mx-track-column__section--midi-transformers,
+.mx-track-column__section--sends {
+  min-height: 0;
+}
+
+.mx-track-column__section--fader {
+  display: flex;
+  flex-direction: column;
+}
+
+.mx-track-column__section--pan {
+  padding-top: 15px;
+}
+
+.mx-track-column__section--name {
+  font-weight: 600;
+}
+
+.mx-track-column__container {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  justify-content: center;
+  position: relative;
+}
+
+.mx-track-column__section--instrument .mx-track-column__container,
+.mx-track-column__section--effects .mx-track-column__container,
+.mx-track-column__section--midi-transformers .mx-track-column__container,
+.mx-track-column__section--sends .mx-track-column__container {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.mx-track-column__slot-container,
+.mx-track-column__slot-container--empty {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  position: relative;
+  width: 90%;
+  border-radius: 6px;
+  height: auto;
+  min-height: 0;
+  margin-left: 5%;
+  overflow: auto;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  background-color: rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(255, 253, 253, 0.05);
+}
+
+.mx-track-column__slot-container--empty {
+  background-color: none;
+  border: none;
+}
+
+.mx-track-column__slot-container::-webkit-scrollbar {
+  display: none;
+}
+
+.mx-track-column__label {
+  margin: 4px 0;
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--mx-col-label);
+  opacity: 0.85;
+}

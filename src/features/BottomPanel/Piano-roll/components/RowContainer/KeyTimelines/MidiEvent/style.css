@@ -1,0 +1,64 @@
+.pr-midi-event {
+  pointer-events: all;
+  z-index: 99999;
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  box-sizing: border-box;
+  border: 1px solid rgb(0, 0, 0);
+}
+
+.pr-midi-event--selected {
+  border: 2px solid rgb(255, 255, 255);
+}
+
+.pr-midi-event__body {
+  position: relative;
+  z-index: 99998;
+  flex: 1;
+  background-color: white;
+  opacity: 0.8;
+}
+
+.pr-midi-event__body--selected {
+  opacity: 1;
+  z-index: 999999;
+}
+
+.pr-midi-event__body:hover {
+  opacity: 1;
+}
+
+.pr-midi-event__resizer {
+  position: relative;
+  height: 100%;
+  width: 4px;
+  cursor: ew-resize;
+  z-index: 99999;
+  pointer-events: all;
+  background-color: white;
+  opacity: 0.8;
+}
+
+.pr-midi-event__resizer:hover {
+  opacity: 1;
+}
+
+.pr-midi-event__resizer--left {
+  z-index: 99999;
+  left: 0px;
+  top: 0px;
+}
+
+.pr-midi-event__resizer--right {
+  z-index: 99999;
+  right: 0px;
+  top: 0px;
+}
+
+.pr-midi-event__selected-label {
+  position: absolute;
+  top: -20px;
+  font-size: 10px;
+  left: 50%;
+}

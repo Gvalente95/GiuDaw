@@ -1,0 +1,18 @@
+.ui-info-box {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  background: var(--primary-color);
+  color: var(--text-color, white);
+  padding: 6px 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  white-space: pre-line;
+  z-index: 1000;
+  margin-top: 4;
+  font-size: 12px;
+  min-width: 120;
+  max-width: 320;
+  z-index: 99999;
+  transform: "none";
+}

@@ -1,0 +1,49 @@
+.pr-key-headers {
+  position: relative;
+}
+
+.pr-key-headers__white-column {
+  position: relative;
+}
+
+.pr-key-headers__key {
+  border-top-right-radius: 10%;
+  border-bottom-right-radius: 10%;
+  color: black;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  border: 0.1px solid black;
+  background-color: rgb(255, 255, 255);
+  padding-bottom: 2px;
+  padding-right: 4px;
+  box-sizing: border-box;
+  font-size: 8px;
+}
+
+.pr-key-headers__key:hover {
+  background-color: rgb(210, 210, 210);
+}
+
+.pr-key-headers__key--black {
+  border-radius: 0px;
+  width: 20px;
+  color: white;
+  background-color: black;
+  left: 0;
+  position: absolute;
+  z-index: 2;
+}
+
+.pr-key-headers__key--black:hover {
+  background-color: rgb(44, 44, 44);
+}
+
+.pr-key-headers__black-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80px;
+}

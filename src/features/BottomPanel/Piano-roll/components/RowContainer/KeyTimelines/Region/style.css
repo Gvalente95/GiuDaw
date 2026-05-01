@@ -1,0 +1,58 @@
+.pr-region {
+  background-color: var(--ws-regions-midi-display-bg, rgba(140, 57, 170, 0.5));
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  border-radius: 5px;
+  z-index: 9999999;
+  border: 1px solid black;
+  top: 0;
+}
+
+.pr-region--selected {
+  border: 1px solid white;
+}
+
+.pr-region__label {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 0.201);
+  font-family: "Orbitron", "Roboto Mono", "Eurostile", "Bank Gothic", "Segoe UI", sans-serif;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  height: 20px;
+  text-align: center;
+  justify-content: center;
+  color: white;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  z-index: 999999999999;
+  pointer-events: all;
+  cursor: grab;
+}
+
+.pr-region__label--selected {
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+.pr-region__resizer--left,
+.pr-region__resizer--right {
+  position: absolute;
+  cursor: ew-resize;
+
+  top: 0;
+  width: 8px;
+  height: 100%;
+  z-index: 1000;
+}
+
+.pr-region__resizer--left {
+  left: 0;
+}
+
+.pr-region__resizer--right {
+  right: 0;
+}
