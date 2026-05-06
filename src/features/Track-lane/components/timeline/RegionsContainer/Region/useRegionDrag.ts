@@ -147,7 +147,7 @@ export function useTrRegionDrag({ regionData, setIsMoving, resizeDirection, setR
     const newStartMs = Math.max(0, mouseMs - offset) - regionData.truncStart;
     const magnMs = MagnetizedMs(newStartMs, allContextMerged.snapValue, pixelsPerMs, allContextMerged.snapStrength);
 
-    const visibleIndexes = getVisibleTrackIndexes(allContextMerged);
+    const visibleIndexes = getVisibleTrackIndexes(allContextMerged, false);
     let newTrackIndex = getHoverTrackIndex(e.clientY, allContextMerged, visibleIndexes);
     if (newTrackIndex === -1) {
       newTrackIndex = regionData.trackIndex;

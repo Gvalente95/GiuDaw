@@ -38,7 +38,7 @@ function TrTimeline() {
   const { lastClickedPanel } = useSettingsContext();
   const dragSet = new Set(trackDragPreview.trackIndexes);
   const orderedTrackIndexes = (() => {
-    const base = getVisibleTrackIndexes(allContextMerged);
+    const base = getVisibleTrackIndexes(allContextMerged, false);
     if (!trackDragPreview.isActive || trackDragPreview.dropIndex == null) return base;
 
     const dragged = base.filter((idx) => dragSet.has(idx));

@@ -2,6 +2,8 @@
   "name": "web_sequencer_layout",
   "version": "0.1.0",
   "private": true,
+  "predeploy": "yarn build",
+  "homepage": "https://gvalente95.github.io/GiuDaw",
   "dependencies": {
     "@headlessui/react": "^2.2.9",
     "@reduxjs/toolkit": "^2.11.2",
@@ -37,7 +39,8 @@
     "eject": "react-scripts eject",
     "dev": "concurrently \"node server.js\" \"react-scripts start\"",
     "loc": "find src -type f \\( -name \"*.ts\" -o -name \"*.tsx\" -o -name \"*.js\" -o -name \"*.jsx\" \\) -print0 | xargs -0 wc -l",
-    "dependency-test": "npx madge --circular --extensions ts ./src"
+    "dependency-test": "npx madge --circular --extensions ts ./src",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -62,6 +65,7 @@
     "@types/node": "^25.3.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
+    "gh-pages": "^6.3.0",
     "jest": "^30.2.0",
     "typescript": "^5.9.3"
   }

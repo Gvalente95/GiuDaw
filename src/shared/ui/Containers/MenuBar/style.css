@@ -1,95 +1,118 @@
 .ui-menu-bar {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  height: 20px;
-  background-color: var(--sixtinary-color);
-  display: flex;
-  border-bottom: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 20px;
+    background-color: var(--sixtinary-color);
+    display: flex;
+    border: 1px solid black;
+    box-sizing: border-box;
 }
 
 .ui-menu-bar--left,
 .ui-menu-bar--right {
-  flex-direction: column;
-  position: absolute;
-  width: 20px;
-  height: 100%;
+    flex-direction: column;
+    position: absolute;
+    width: 20px;
+    height: 100%;
 }
 
 .ui-menu-bar--left {
-  left: 0px;
+    left: 0px;
 }
 
 .ui-menu-bar--right {
-  right: 0px;
+    right: 0px;
 }
 
 .ui-menu-bar__title {
-  color: var(--text-color, white);
-  font-size: 12px;
-  font-family: inherit;
-  font-weight: inherit;
-  letter-spacing: inherit;
-  text-transform: uppercase;
-  padding-left: 8px;
+    color: var(--text-color, white);
+    font-size: 12px;
+    font-family: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    text-transform: uppercase;
+    padding-left: 8px;
+}
+
+.ui-menu-bar__buttons {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+.ui-menu-bar__buttons--top,
+.ui-menu-bar__buttons--bottom {
+    flex-direction: row;
+}
+
+.ui-menu-bar__buttons--left,
+.ui-menu-bar__buttons--right {
+    flex-direction: column;
 }
 
 .ui-menu-bar__button {
-  color: rgb(255, 171, 67);
-  font-size: 12px;
-  font-family: inherit;
-  font-weight: inherit;
-  letter-spacing: inherit;
-  text-transform: uppercase;
-  background: var(--tertiary-color);
-  flex: 1;
+    color: rgb(255, 171, 67);
+    font-size: 12px;
+    font-family: inherit;
+    font-weight: inherit;
+    letter-spacing: inherit;
+    text-transform: uppercase;
+    background: var(--tertiary-color);
+    flex: 1;
+    margin: 0;
+    border: none;
 }
 
 .ui-menu-bar__button--disabled {
-  background: rgba(40, 40, 40, 0.645);
-  opacity: 0.5;
-  color: rgba(255, 255, 255, 0.5);
-  cursor: pointer;
+    background: rgba(40, 40, 40, 0.645);
+    opacity: 0.5;
+    color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
 }
 
 .ui-menu-bar__button--disabled:hover {
-  filter: brightness(1.2);
-  background: rgba(255, 255, 255, 0.149);
+    filter: brightness(1.2);
+    background: rgba(255, 255, 255, 0.149);
 }
 
 .ui-menu-bar__button--left,
 .ui-menu-bar__button--right {
-  writing-mode: vertical-rl; /* or vertical-lr for left-to-right */
-  width: 100%;
-  height: auto;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-  display: flex;
+    writing-mode: vertical-rl; /* or vertical-lr for left-to-right */
+    width: 100%;
+    height: 200px;
+    height: auto;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 10px;
 }
 
 .ui-menu-bar__button--top {
-  writing-mode: top-rl;
-  width: 33%;
-  height: 100%;
-  flex: 1 0 0;
-  text-align: center;
-  justify-content: center;
-  align-items: center;
+    writing-mode: top-rl;
+    width: 33%;
+    height: 100%;
+    flex: 1 0 0;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 
 .menu-bar-wrapper--top,
 .menu-bar-wrapper--bottom {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
 }
 
 .menu-bar-wrapper--left,
 .menu-bar-wrapper--right {
-  display: flex;
-  flex-direction: row;
-  height: 100%;
-  width: 100%;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
 }

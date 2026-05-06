@@ -1,59 +1,61 @@
 .ui-icon-button {
-  background-color: var(--button-bg, #2a2a2a);
-  padding: 6px 12px;
-  border: 1px solid var(--button-border-color, #555);
-  border-radius: 4px;
-  min-width: 32px;
-  min-height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  box-sizing: border-box;
-  color: var(--text-color, white);
+    background-color: var(--button-bg, #2a2a2a);
+    padding: 6px 12px;
+    border: 1px solid var(--button-border-color, #555);
+    border-radius: 4px;
+    min-width: 32px;
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-sizing: border-box;
+    color: var(--text-color, white);
 }
 
 .ui-icon-button--with-label {
-  position: relative;
-  height: 36px;
-  min-height: 36px;
-  padding: 0 8px;
+    position: relative;
+    height: 36px;
+    min-height: 36px;
+    padding: 0 8px;
 }
 
 .ui-icon-button__icon {
-  width: 16px;
-  height: 16px;
-  max-width: calc(100% - 4px);
-  max-height: calc(100% - 4px);
-  display: block;
-  margin: 0;
+    width: 16px;
+    height: 16px;
+    max-width: calc(100% - 4px);
+    max-height: calc(100% - 4px);
+    display: block;
+    margin: 0;
+    object-fit: contain;
+    pointer-events: none;
 }
 
 .ui-icon-button__label {
-  display: block;
-  line-height: 1;
+    display: block;
+    line-height: 1;
 }
 
 .ui-icon-button__label--under {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 4px;
-  text-align: center;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  white-space: nowrap;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
 }
 
 .ui-icon-button--with-label .ui-icon-button__icon {
-  position: absolute;
-  left: 50%;
-  top: calc(50% - 4px);
-  transform: translate(-50%, -50%);
-  width: 13px;
-  height: 13px;
-  max-width: calc(100% - 8px);
-  max-height: calc(100% - 16px);
+    position: absolute;
+    left: 50%;
+    top: calc(50% - 4px);
+    transform: translate(-50%, -50%);
+    width: 13px;
+    height: 13px;
+    max-width: calc(100% - 8px);
+    max-height: calc(100% - 16px);
 }

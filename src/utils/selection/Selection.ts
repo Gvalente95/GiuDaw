@@ -45,7 +45,7 @@ export function moveToSelectedEdge(context: GlobalContextMerged, edge = "start",
 export function selectAllTracks(context: GlobalContextMerged, onlyVisible: boolean = true) {
   const { setSelectedTracksIndexes, lastClickedPanel, tracks } = context;
   const isInMixer = lastClickedPanel === "BottomPanel";
-  const visibleTracksIndexes = onlyVisible ? (isInMixer ? getMixerTrackIndexes(context) : getVisibleTrackIndexes(context)) : getTrackIndexes(tracks);
+  const visibleTracksIndexes = onlyVisible ? (isInMixer ? getMixerTrackIndexes(context) : getVisibleTrackIndexes(context, false)) : getTrackIndexes(tracks);
   setSelectedTracksIndexes(visibleTracksIndexes);
 }
 

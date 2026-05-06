@@ -1,99 +1,106 @@
 .auto-dropdown {
-  --auto-side-width: clamp(14px, 22%, 26px);
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) var(--auto-side-width);
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  box-sizing: border-box;
+    --auto-side-width: clamp(14px, 22%, 26px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--auto-side-width);
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    box-sizing: border-box;
 }
 
 .auto-dropdown__dropdown {
-  width: 100%;
-  height: 100%;
-  min-width: 0;
-  min-height: 0;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
 }
 
 .auto-dropdown__dropdown > * {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
 }
 
 .auto-dropdown .ui-dropdown-menu {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  display: flex;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    display: flex;
 }
 
 .auto-dropdown .ui-dropdown-menu__button,
 .auto-dropdown .ui-dropdown-menu__button--with-label,
 .auto-dropdown .button {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
 }
 
 .auto-dropdown .ui-dropdown-menu__button--with-label {
-  padding-top: 0;
-  padding-bottom: 0;
+    padding-top: 0;
+    padding-bottom: 0;
 }
 
 .auto-dropdown__toggle {
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  min-height: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 0;
 }
 
 .auto-dropdown__toggle-display,
 .auto-dropdown__toggle-active {
-  width: 100%;
-  height: auto;
-  flex: 1 1 50%;
-  margin: 0;
-  padding: 0;
-  display: flex;
+    width: 100%;
+    height: auto;
+    flex: 1 1 50%;
+    margin: 0;
+    padding: 0;
+    display: flex;
 }
 
 .auto-dropdown__side-btn {
-  box-sizing: border-box;
-  width: 100%;
-  height: 100%;
-  flex: 1 1 auto;
-  min-height: 0;
-  border: 1px solid var(--button-border-color, #555);
-  background: var(--button-bg, #3a3a3a);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  user-select: none;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+    border: 1px solid var(--button-border-color, #555);
+    background: var(--button-bg, #3a3a3a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
 }
 
 .auto-dropdown__side-btn:hover {
-  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.04) 36%, rgba(0, 0, 0, 0.08) 100%);
+    background-image: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.12) 0%,
+        rgba(255, 255, 255, 0.04) 36%,
+        rgba(0, 0, 0, 0.08) 100%
+    );
 }
 
 .auto-dropdown__side-btn:active {
-  transform: translateY(1px);
+    transform: translateY(1px);
 }
 
 .auto-dropdown__side-btn:focus,
 .auto-dropdown__side-btn:focus-visible {
-  outline: none;
+    outline: none;
 }
 
 .auto-dropdown__side-btn--on {
-  background-color: var(--button-active-bg, #2a2a2a);
+    background-color: var(--button-active-bg, #2a2a2a);
 }
 
 .auto-dropdown__side-btn-icon {
-  width: clamp(9px, 60%, 16px);
-  height: clamp(9px, 60%, 16px);
-  display: block;
+    width: clamp(9px, 60%, 16px);
+    height: clamp(9px, 60%, 16px);
+    display: block;
+    object-fit: contain;
+    pointer-events: none;
 }

@@ -1,86 +1,88 @@
 .button.ui-toggle-button--on {
-  filter: brightness(1.2);
+    filter: brightness(1.2);
 }
 
 .button.ui-toggle-button--off {
-  opacity: 0.5;
+    opacity: 0.5;
 }
 
 .ui-toggle-button--with-label {
-  position: relative;
-  height: 36px;
-  min-height: 36px;
-  padding: 0 8px;
+    position: relative;
+    height: 36px;
+    min-height: 36px;
+    padding: 0 8px;
 }
 
 .ui-toggle-button__icon {
-  width: clamp(10px, calc(100% - 4px), 16px);
-  height: clamp(10px, calc(100% - 4px), 16px);
-  margin-right: 6px;
-  display: block;
-  flex: 0 0 auto;
+    width: clamp(10px, calc(100% - 4px), 16px);
+    height: clamp(10px, calc(100% - 4px), 16px);
+    margin-right: 6px;
+    display: block;
+    flex: 0 0 auto;
+    object-fit: contain;
+    pointer-events: none;
 }
 
 .ui-toggle-button__icon:not(.ui-toggle-button__icon--stacked) {
-  margin-right: 0;
+    margin-right: 0;
 }
 
 .ui-toggle-button__icon--stacked {
-  margin-right: 0;
+    margin-right: 0;
 }
 
 .ui-toggle-button__icon-node {
-  margin-right: 6px;
-  vertical-align: middle;
-  flex: 0 0 auto;
+    margin-right: 6px;
+    vertical-align: middle;
+    flex: 0 0 auto;
 }
 
 .ui-toggle-button__icon-node:not(.ui-toggle-button__icon-node--stacked) {
-  margin-right: 0;
+    margin-right: 0;
 }
 
 .ui-toggle-button__icon-node--stacked {
-  margin-right: 0;
+    margin-right: 0;
 }
 
 .ui-toggle-button__label {
-  display: inline-block;
-  line-height: 1;
+    display: inline-block;
+    line-height: 1;
 }
 
 .ui-toggle-button__label--under {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 4px;
-  text-align: center;
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  white-space: nowrap;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4px;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
 }
 
 .ui-toggle-button--with-label .ui-toggle-button__icon,
 .ui-toggle-button--with-label .ui-toggle-button__icon-node {
-  margin-right: 0;
+    margin-right: 0;
 }
 
 .ui-toggle-button--with-label .ui-toggle-button__icon {
-  position: absolute;
-  left: 50%;
-  top: calc(50% - 4px);
-  transform: translate(-50%, -50%);
-  width: 13px;
-  height: 13px;
-  max-width: calc(100% - 8px);
-  max-height: calc(100% - 16px);
+    position: absolute;
+    left: 50%;
+    top: calc(50% - 4px);
+    transform: translate(-50%, -50%);
+    width: 13px;
+    height: 13px;
+    max-width: calc(100% - 8px);
+    max-height: calc(100% - 16px);
 }
 
 .ui-toggle-button--with-label .ui-toggle-button__icon-node {
-  position: absolute;
-  left: 50%;
-  top: calc(50% - 4px);
-  transform: translate(-50%, -50%);
-  line-height: 1;
+    position: absolute;
+    left: 50%;
+    top: calc(50% - 4px);
+    transform: translate(-50%, -50%);
+    line-height: 1;
 }

@@ -1,4 +1,4 @@
-import usePlayback from "app/SequencerShell/hooks/usePlayback";
+import usePlayback from "./usePlayback";
 import useInput from "./useInput";
 import useLoad from "./useLoad";
 import useUpdateScheme from "./useUpdateScheme";

@@ -23,9 +23,6 @@ export function createTrackPlayer(track: Track, ctx: GlobalContextMerged) {
 
   const player = tonePlayer.withTrack(undefined, { managed: false }) as ExtendedPlayer;
 
-  // Keep a single explicit stereo input path per track.
-  // This avoids parallel source feeds (notably on master) that can cause
-  // channel behavior to collapse to a mono-like result.
   (fxInput as unknown as AudioNode).channelCount = 2;
   (fxInput as unknown as AudioNode).channelCountMode = "explicit";
 

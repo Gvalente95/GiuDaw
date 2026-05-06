@@ -21,7 +21,7 @@ export function useHeaderMouseDrag(index: number) {
     const containerTop = TrHeadersContainerRef.current?.getBoundingClientRect().top ?? 0;
     const anchoredY = clientY - containerTop - dragOffsetY.current;
     const draggedSet = new Set(dragTrackIndexes.current);
-    const visibleTrackIndex = getVisibleTrackIndexes(allContextMerged);
+    const visibleTrackIndex = getVisibleTrackIndexes(allContextMerged, false);
     const visibleTrackIndexes = visibleTrackIndex.filter((idx) => {
       if (draggedSet.has(idx)) return false;
       return true;
@@ -79,7 +79,7 @@ export function useHeaderMouseDrag(index: number) {
       setSelectedTracksIndexes([index]);
     }
     if (dragActivated.current) {
-      const visibleTrackIndexes = getVisibleTrackIndexes(allContextMerged);
+      const visibleTrackIndexes = getVisibleTrackIndexes(allContextMerged, false);
       const maxDropIndex = Math.max(...visibleTrackIndexes) + 1;
       const committedDropIndex = Math.max(0, Math.min(dragDropIndex.current, maxDropIndex));
       const nextSelected = reorderSelectedTracksOnDrop(dragTrackIndexes.current, committedDropIndex, tracks, regions, setTracks);
@@ -99,7 +99,7 @@ export function useHeaderMouseDrag(index: number) {
     if (e.button !== 0) return;
     lastClickedRef.current = "track";
 
-    const visibleTrackIndexes = getVisibleTrackIndexes(allContextMerged);
+    const visibleTrackIndexes = getVisibleTrackIndexes(allContextMerged, false);
 
     let nextSelectedTracks = selectedTracksIndexes.filter((i) => visibleTrackIndexes.includes(i));
     if (nextSelectedTracks.includes(index)) {
@@ -158,7 +158,7 @@ export function useHeaderMouseDrag(index: number) {
     }
 
     setTrackDragPreview((prev) => {
-      const visibleTrackIndexes = getVisibleTrackIndexes(allContextMerged);
+      const visibleTrackIndexes = getVisibleTrackIndexes(allContextMerged, false);
       const maxDropIndex = Math.max(...visibleTrackIndexes) + 1;
       const clampedDropIdx = newIdx == null || newIdx < 0 || newIdx > maxDropIndex ? prev.dropIndex : newIdx;
       if (clampedDropIdx != null) dragDropIndex.current = clampedDropIdx;

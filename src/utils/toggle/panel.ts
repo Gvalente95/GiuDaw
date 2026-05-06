@@ -2,10 +2,10 @@ import { GlobalContextMerged } from "contexts/Global_Context";
 import { PanelImperativeHandle } from "react-resizable-panels";
 import { RefObject } from "react";
 
-export function isPanelVisible(panelRef: RefObject<PanelImperativeHandle | null>): boolean {
+export function isPanelVisible(panelRef: RefObject<PanelImperativeHandle | null>, minSize = 0): boolean {
   if (!panelRef || !panelRef.current) return false;
   const curSize = panelRef.current.getSize().asPercentage;
-  return curSize > 0;
+  return curSize > minSize;
 }
 
 export function getVisiblePanels(context: GlobalContextMerged): RefObject<PanelImperativeHandle | null>[] {

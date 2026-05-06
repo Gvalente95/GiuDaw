@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/GiuDaw/static/css/main.87828d32.css",
+    "main.js": "/GiuDaw/static/js/main.7da34ce6.js",
+    "static/media/metronome_1.wav": "/GiuDaw/static/media/metronome_1.b50d1a2a12e4c54c1065.wav",
+    "static/media/metronome_0.wav": "/GiuDaw/static/media/metronome_0.9833831e9be259097f4b.wav",
+    "static/media/settings.svg": "/GiuDaw/static/media/settings.7ea9e08f88f4dbdd58a4cefd3acfd32b.svg",
+    "static/media/eigth.svg": "/GiuDaw/static/media/eigth.a9408e9c51b2c99303406efea0e014ad.svg",
+    "static/media/efstart.svg": "/GiuDaw/static/media/efstart.5703010426c19e34bc8ae70831e3997c.svg",
+    "static/media/hide.svg": "/GiuDaw/static/media/hide.e8f5d6f76b195f6a3ba5c90741980352.svg",
+    "static/media/metro-on_2.svg": "/GiuDaw/static/media/metro-on_2.8a7a5531d4299fd4f859e300b39674cc.svg",
+    "static/media/metro-on.svg": "/GiuDaw/static/media/metro-on.ed74648d0a937e160a186e29e6158daf.svg",
+    "static/media/show.svg": "/GiuDaw/static/media/show.9756039159a9bf98b32acc175f25d245.svg",
+    "static/media/REC_on.svg": "/GiuDaw/static/media/REC_on.d662f5812745119d2dd1dffbee1ed99d.svg",
+    "static/media/replay.svg": "/GiuDaw/static/media/replay.a7bcd98923363c84322ea09612885ca8.svg",
+    "static/media/on.svg": "/GiuDaw/static/media/on.e71f48b0aaa3ffde0af77179d9d98712.svg",
+    "static/media/lock.svg": "/GiuDaw/static/media/lock.32d68115ec381da02db954f0a09664e3.svg",
+    "static/media/magnet.svg": "/GiuDaw/static/media/magnet.b24034517f80c722d3f832b98c7a1527.svg",
+    "static/media/nodes.svg": "/GiuDaw/static/media/nodes.0d961e3e5b88a49d016b3e530472982b.svg",
+    "static/media/quarter.svg": "/GiuDaw/static/media/quarter.16c8e1148a9b988e3564e4f52dae00ff.svg",
+    "static/media/pause.svg": "/GiuDaw/static/media/pause.6401d4ea4e2a76b05e94a4f092292024.svg",
+    "static/media/triple.svg": "/GiuDaw/static/media/triple.2da14241fdfe0aee911c1537fb30619d.svg",
+    "static/media/half.svg": "/GiuDaw/static/media/half.dc43c276da4ca5855718911935eb5c48.svg",
+    "static/media/double.svg": "/GiuDaw/static/media/double.0e31706d6e48a01d6ee468c1b91f9aa6.svg",
+    "static/media/ronde.svg": "/GiuDaw/static/media/ronde.5bb95f4f1879be4faf1861e0e935ff81.svg",
+    "static/media/white.svg": "/GiuDaw/static/media/white.e9aea0258e6b6f666ff88799628c38eb.svg",
+    "static/media/play.svg": "/GiuDaw/static/media/play.67782bc7943cb3eeb4eaa05f8bf5e480.svg",
+    "static/media/Text-Style.svg": "/GiuDaw/static/media/Text-Style.967535e48f1ec2a01485b908e5fba0b1.svg",
+    "static/media/note.svg": "/GiuDaw/static/media/note.3aaba5e16f85d3a6039f1294bb99dda9.svg",
+    "index.html": "/GiuDaw/index.html",
+    "main.87828d32.css.map": "/GiuDaw/static/css/main.87828d32.css.map",
+    "main.7da34ce6.js.map": "/GiuDaw/static/js/main.7da34ce6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.87828d32.css",
+    "static/js/main.7da34ce6.js"
+  ]
+}

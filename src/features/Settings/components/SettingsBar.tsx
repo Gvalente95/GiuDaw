@@ -1,3 +1,4 @@
+import { CloseButton, SimpleButton } from "shared/ui";
 import ProjectTitle from "./ProjectTitle";
 
 import "style/Panel.css";

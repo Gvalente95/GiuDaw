@@ -47,6 +47,8 @@ export function onNewProject(allcontextMerged: GlobalContextMerged, allContext: 
       } else {
         console.warn("found no loaded with key " + projName + " from local storage");
       }
-    }
+	}
   });
+	
+	
 }

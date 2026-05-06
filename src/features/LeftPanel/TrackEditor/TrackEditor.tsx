@@ -147,7 +147,7 @@ export function TrackEditor() {
           <IconButton
             iconColor={`${isLocked ? "white" : "rgba(0, 0, 0, 0.5)"}`}
             className="track-editor--track-info-lock-button"
-            icon={lockIcon}
+            iconUrl={lockIcon}
             style={{ width: 25, height: 25 }}
             onClick={() => {
               if (isLocked) setTargetTrack();

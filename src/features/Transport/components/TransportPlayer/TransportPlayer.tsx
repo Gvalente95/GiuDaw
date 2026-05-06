@@ -14,57 +14,61 @@ import RecAheadBarsDropdown from "./RecAheadBarsDropdown";
 import { usePlaybackContext } from "contexts/_index";
 
 function TransportPlayer() {
-  const allContext = useGlobalContextMerged();
-  const { setPlayheadMs } = allContext;
-  const { readFromCycleActive, setReadFromCycleActive } = usePlaybackContext();
-  const { isRecording, setMetronomeActive, metronomeBeatRef, isPaused, metronomeActive } = usePlaybackContext();
-  const playImg = isPaused ? playIcon : pauseicon;
+    const allContext = useGlobalContextMerged();
+    const { setPlayheadMs } = allContext;
+    const { readFromCycleActive, setReadFromCycleActive } = usePlaybackContext();
+    const { isRecording, setMetronomeActive, metronomeBeatRef, isPaused, metronomeActive } =
+        usePlaybackContext();
+    const playImg = isPaused ? playIcon : pauseicon;
 
-  return (
-    <>
-      <div className="tb-transport-player__spacer-start" />
-      {IconButton({
-        style: { width: "40px" },
-        icon: playImg,
-        info: `${(isPaused ? "Start" : "Pause") + " playback"}\n\nKey-bind: SpaceBar`,
-        onClick: () => togglePlayback(allContext),
-      })}
-      {IconButton({
-        style: { width: "40px" },
-        icon: efStartIcon,
-        onClick: () => setPlayheadMs(0),
-        info: "Reset Play Position\n\nKey-bind: Enter",
-      })}
-      {IconButton({
-        style: { width: "40px" },
-        icon: recOnIcon,
-        info: `${isRecording ? "Stop" : "Start"} Recording\n\nKey-bind: r\n`,
-        onClick: () => toggleRecording(allContext),
-        iconColor: isRecording ? "rgb(255, 0, 0)" : "rgba(0,0,0,.4)",
-      })}
-      <div className="tb-transport-player__time-slot">
-        <TimeDisplayer />
-      </div>
+    return (
+        <>
+            <div className="tb-transport-player__spacer-start" />
+            {IconButton({
+                style: { width: "40px" },
+                iconUrl: playImg,
+                info: `${(isPaused ? "Start" : "Pause") + " playback"}\n\nKey-bind: SpaceBar`,
+                onClick: () => togglePlayback(allContext),
+                iconColor: "rgb(0, 0, 0, .8)",
+            })}
+            {IconButton({
+                style: { width: "40px" },
+                iconUrl: efStartIcon,
+                onClick: () => setPlayheadMs(0),
+                info: "Reset Play Position\n\nKey-bind: Enter",
+                iconColor: "rgb(0, 0, 0, .8)",
+            })}
+            {IconButton({
+                style: { width: "40px" },
+                iconUrl: recOnIcon,
+                info: `${isRecording ? "Stop" : "Start"} Recording\n\nKey-bind: r\n`,
+                onClick: () => toggleRecording(allContext),
+                iconColor: isRecording ? "rgb(255, 0, 0)" : "rgba(0,0,0,.4)",
+            })}
+            <div className="tb-transport-player__time-slot">
+                <TimeDisplayer />
+            </div>
 
-      {IconButton({
-        style: { width: "40px" },
-        icon: replayIcon,
-        iconColor: readFromCycleActive ? "rgb(255, 123, 0)" : "rgba(0, 0, 0, .4)",
-        onClick: () => setReadFromCycleActive(!readFromCycleActive),
-        info: `${readFromCycleActive ? "Disable" : "Enable"} Read From Last Pause\nResume from last pause position on Play (instead of current playhead).`,
-      })}
-      <RecAheadBarsDropdown />
-      <div className="tb-transport-player__spacer" />
-      {IconButton({
-        style: { width: "40px" },
-        icon: Math.round(metronomeBeatRef.current) % 2 === 0 ? metroOnIcon : metroOnIcon2,
-        info: `${(metronomeActive ? "Disable" : "Enable") + " metronome"}\n\nKey-bind: n`,
-        onClick: () => setMetronomeActive(!metronomeActive),
-        iconColor: metronomeActive ? "rgb(146, 231, 41)" : "rgba(0, 0, 0, .4)",
-      })}
-      <div className="tb-transport-player__spacer" />
-    </>
-  );
+            {IconButton({
+                style: { width: "40px" },
+                iconUrl: replayIcon,
+                iconColor: readFromCycleActive ? "rgb(255, 123, 0)" : "rgba(0, 0, 0, .4)",
+                onClick: () => setReadFromCycleActive(!readFromCycleActive),
+                info: `${readFromCycleActive ? "Disable" : "Enable"} Read From Last Pause\nResume from last pause position on Play (instead of current playhead).`,
+            })}
+            <RecAheadBarsDropdown />
+            <div className="tb-transport-player__spacer" />
+            {IconButton({
+                style: { width: "40px" },
+                iconUrl:
+                    Math.round(metronomeBeatRef.current) % 2 === 0 ? metroOnIcon : metroOnIcon2,
+                info: `${(metronomeActive ? "Disable" : "Enable") + " metronome"}\n\nKey-bind: n`,
+                onClick: () => setMetronomeActive(!metronomeActive),
+                iconColor: metronomeActive ? "rgb(146, 231, 41)" : "rgba(0, 0, 0, .4)",
+            })}
+            <div className="tb-transport-player__spacer" />
+        </>
+    );
 }
 
 export default TransportPlayer;

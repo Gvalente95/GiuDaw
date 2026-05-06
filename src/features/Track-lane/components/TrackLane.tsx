@@ -19,7 +19,7 @@ function TrackLanePanel() {
   return (
     <div ref={tracklanePanelRef} className="tr-track-panel" id="track-lane__full" style={{ width: "100%", height: "100%" }}>
       <Group orientation="horizontal" style={{ width: "100%", height: "100%" }}>
-        <Panel collapsible collapsedSize={10} defaultSize={300} minSize={300} maxSize={300}>
+        <Panel collapsible collapsedSize={0} defaultSize={300} minSize={300} maxSize={300}>
           <TrHeaders />
         </Panel>
         <div className="track-lane__separator" />

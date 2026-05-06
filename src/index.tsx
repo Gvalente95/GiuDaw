@@ -1,8 +1,8 @@
 import ReactDOM from "react-dom/client";
 
-import { AppProviders } from "app/AppProviders";
+import { AppProviders } from "AppProviders";
 
-import SequencerShell from "app/SequencerShell/SequencerShell";
+import SequencerShell from "app/SequencerShell";
 
 import "./style/colorSchemes.css";
 import "./style/index.css";

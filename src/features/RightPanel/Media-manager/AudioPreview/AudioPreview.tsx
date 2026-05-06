@@ -24,7 +24,7 @@ const MmAudioPreviewPanel = forwardRef((props, ref) => {
         <IconButton
           iconColor={`${isPlaying ? "rgb(255, 132, 25)" : "rgb(127, 127, 127)"}`}
           style={{ background: "rgba(0, 0, 0, 0.21)", borderTopRightRadius: 5, padding: 3, borderRadius: 0, border: "none", height: "20px", width: "30px" }}
-          icon={isPlaying ? pauseIcon : playIcon}
+          iconUrl={isPlaying ? pauseIcon : playIcon}
           onClick={() => handlePlayPause()}
         ></IconButton>
       </div>

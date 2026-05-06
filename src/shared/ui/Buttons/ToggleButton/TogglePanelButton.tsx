@@ -38,7 +38,7 @@ export function TogglePanelButton({ panelIcon, panelLabel, panelRef, key = null 
   return (
     <div>
       {panelIcon ? (
-        <IconButton label={panelLabel} icon={panelIcon} iconColor="rgb(170, 147, 210)" onClick={togglePanel} />
+        <IconButton label={panelLabel} iconUrl={panelIcon} iconColor="rgb(170, 147, 210)" onClick={togglePanel} />
       ) : (
         <ToggleButton label={panelLabel} onClick={togglePanel} state={isPanelOpen(panelRef)} />
       )}

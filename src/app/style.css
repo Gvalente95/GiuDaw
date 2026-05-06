@@ -1,0 +1,73 @@
+.ws-main-layout {
+    height: 100vh;
+    width: 100%;
+    outline: none;
+}
+
+.ws-main-layout:focus,
+.ws-main-layout:focus-visible {
+    outline: none;
+}
+
+.bottom-panel-opener--vertical,
+.bottom-panel-opener--left,
+.bottom-panel-opener--right {
+    position: fixed;
+    z-index: 1;
+    color: rgb(255, 255, 255, 0.2);
+    display: flex;
+    opacity: 0.5;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    outline: 2px dashed rgba(0, 0, 0, 0.219);
+    transition:
+        color 220ms ease,
+        top 220ms ease,
+        background-color 220ms ease;
+    box-sizing: content-box;
+    cursor: pointer;
+}
+
+.bottom-panel-opener--vertical {
+    left: 50%;
+    width: 60px;
+    height: 20px;
+
+    top: calc(100% - 10px);
+    transform: translateX(-50%);
+    transform: translateY(-50%);
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+}
+
+.bottom-panel-opener--left,
+.bottom-panel-opener--right {
+    border: none;
+    width: 20px;
+    height: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.bottom-panel-opener--right {
+    border-bottom-left-radius: 200px;
+    border-top-left-radius: 200px;
+    right: 0px;
+}
+
+.bottom-panel-opener--left {
+    border-bottom-right-radius: 200px;
+    border-top-right-radius: 200px;
+}
+
+.bottom-panel-opener--vertical:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.bottom-panel-opener--left:hover,
+.bottom-panel-opener--right:hover {
+    color: white;
+    background: var(--tertiary-color);
+}

@@ -28,7 +28,7 @@ export function useDraggedRegionHooks() {
 
   function getTrackIndexAndTop() {
     let top = rect.top;
-    const visibleTracksIndexes = getVisibleTrackIndexes(allContextMerged);
+    const visibleTracksIndexes = getVisibleTrackIndexes(allContextMerged, false);
     const lastIdx = visibleTracksIndexes[visibleTracksIndexes.length - 1];
 
     var idx = getHoverTrackIndex(e.clientY, allContextMerged, visibleTracksIndexes);
